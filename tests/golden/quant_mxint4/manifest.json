@@ -1,0 +1,24 @@
+{
+ "B": 1,
+ "K": 256,
+ "N": 8,
+ "case": "quant_mxint4",
+ "files": {
+  "W_mma16.u8": "f9d3861de55cc14f02706a77d189cded4fce441de04c4811ee1d3165a5f08b9c",
+  "W_plain.u8": "d712bf4a37468c85fa8090b8cf89c6692906290445986d02d6b77a535fafe494",
+  "W_repacked.u8": "5daf5934832994da4a059f3ce02fdd7504b0741eedab7266d8bf62c7f4bdc1a0",
+  "Wdec.f64": "5a20433fb2ac6dbfb9a859bcbf85d1fc01eae0a1ef71b3ddb2bb2f94a8fdeb3a",
+  "Wf.f32": "1d428b67704c9ee1142c5ba13bef8dcc971dafcb5c47b3bb0a41e3a2a668e4d3",
+  "scales.u8": "8714420e22d9be1c4e5236f8620ea2dba536df5706fa3556bda2d4d874662325",
+  "x.f16": "5cac1c86066f469bfc4051736fd0e27b653d2377ef14ab407ac910d776ea3eeb",
+  "y_ref.f16": "defae6044c20192048b652c6dfaf166de812cbd0c795a50895b3aae2cba85782",
+  "y_ref.f64": "1d69b2ba8134d424dff78426042fbc837122fc9f873bc89b104be328e229dedf"
+ },
+ "format": "mxint4",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "packer contract. rows: 0 normal, 1 exact ties, 2 saturation/clamp, 3 all-zero unit/group, 4 tiny amax (MX: < 2^-124, se clamp; INT4: scale underflow -> 2^-24), 5 all-positive, 6 constant (+0.3 / -0.3 halves), 7 heavy-tailed",
+ "packer_contract": true,
+ "seed": 20261127006
+}

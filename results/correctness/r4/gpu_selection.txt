@@ -1,0 +1,8 @@
+# T0 GPU selection (PLAN_4 T0), Sat Nov 28 02:11:03 CST 2026
+# nvidia-smi --query-gpu=index,utilization.gpu,memory.used --format=csv (before):
+index, utilization.gpu [%], memory.used [MiB], memory.total [MiB]
+0, 0 %, 20 MiB, 32607 MiB
+1, 0 %, 10288 MiB, 32607 MiB
+# Least loaded: GPU 0 (0 %, 20 MiB). GPU 1: 0 % util but 10288 MiB foreign memory.
+CUDA_VISIBLE_DEVICES=0
+# Dev mode only; one GPU process at a time; no clocks/power/persistence changes.

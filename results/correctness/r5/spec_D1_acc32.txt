@@ -1,0 +1,25 @@
+# R5 set D(1) restricted to the 4 acc32 entries (BUSY rule, PLAN_5 T3): x B{1,8} x R{1,4,8} BD128 N=64 K=1024
+gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128
+gemv_mxfp4_v3_bitopx4acc32:64:1024:1:4:128
+gemv_mxfp4_v3_bitopx4acc32:64:1024:1:8:128
+gemv_mxfp4_v3_bitopx4acc32:64:1024:8:1:128
+gemv_mxfp4_v3_bitopx4acc32:64:1024:8:4:128
+gemv_mxfp4_v3_bitopx4acc32:64:1024:8:8:128
+gemv_mxint4_v3_magicx4acc32:64:1024:1:1:128
+gemv_mxint4_v3_magicx4acc32:64:1024:1:4:128
+gemv_mxint4_v3_magicx4acc32:64:1024:1:8:128
+gemv_mxint4_v3_magicx4acc32:64:1024:8:1:128
+gemv_mxint4_v3_magicx4acc32:64:1024:8:4:128
+gemv_mxint4_v3_magicx4acc32:64:1024:8:8:128
+gemv_int4g32_v3_magicx4acc32:64:1024:1:1:128
+gemv_int4g32_v3_magicx4acc32:64:1024:1:4:128
+gemv_int4g32_v3_magicx4acc32:64:1024:1:8:128
+gemv_int4g32_v3_magicx4acc32:64:1024:8:1:128
+gemv_int4g32_v3_magicx4acc32:64:1024:8:4:128
+gemv_int4g32_v3_magicx4acc32:64:1024:8:8:128
+gemv_int4g128_v3_magicx4acc32:64:1024:1:1:128
+gemv_int4g128_v3_magicx4acc32:64:1024:1:4:128
+gemv_int4g128_v3_magicx4acc32:64:1024:1:8:128
+gemv_int4g128_v3_magicx4acc32:64:1024:8:1:128
+gemv_int4g128_v3_magicx4acc32:64:1024:8:4:128
+gemv_int4g128_v3_magicx4acc32:64:1024:8:8:128

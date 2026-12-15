@@ -1,0 +1,24 @@
+{
+ "B": 4,
+ "K": 128,
+ "N": 8,
+ "case": "dec_exh_int4g128",
+ "files": {
+  "W_mma16.u8": "79a87ee89ac716374fc33959b0d317be7cbf76b3d05a3cd644d89e25fde47ef2",
+  "W_plain.u8": "cce89d176e2418acd8a0b0fcfc2dec049f5eac851d168d8f434581159dd3a1da",
+  "W_repacked.u8": "9fa3eec6280249183e27867b96fa432c604c30568e7e241dbbce58063853cd42",
+  "Wdec.f64": "19a4b99cd54bf0c7d936fd83eeaa22ce1ff249fcd58a5d0ac8d694f6590686a3",
+  "scales.f16": "8363c5e4d31789345686ed0f61e612396a9007a0258f44be905807c2c310b1c8",
+  "x.f16": "8ac123e15d4438125cd03d0ed6a221291f863530997b16071fe3bc0820a2512a",
+  "y_ref.f16": "ea1a73412981a2d978ff526e5355bc2fa77e5819ae7b2f3c470221d3cfebc748",
+  "y_ref.f64": "a9b6b2befbcdcc73a427df3fa9f8e3b97f062cf5581bdb9990b5a0d18e4923ac",
+  "zeros.u8": "8cbd8d5998507803d31233b9c121d0cff8e34a9e6dd997a7236572acb0132562"
+ },
+ "format": "int4g128",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 128,
+ "note": "decoder-only; MX rows: scales incl. 0x01,0x7E..0x81,0x86,0x79,0xFE (one unit only, so FP32 overflow gives +-inf, never inf-inf), row 6 all 0x00, row 7 has 0xFF (NaN row). INT4 rows: one FP16 scale per row (incl. negative and subnormal), zp from {0,1,7,8,15,255,3,12}. Bit-exact y assumes: in-unit partial sums in FP16 or FP32, scale applied once per unit (or per element) in FP32, cross-unit sum in FP32.",
+ "packer_contract": false,
+ "seed": 20261127015
+}

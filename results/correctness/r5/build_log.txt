@@ -1,0 +1,174 @@
+mkdir -p build results/sass results/sass/r5
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v0.cu -o build/gemv_v0.o 2> results/sass/r5/ptxas_v0.txt || (cat results/sass/r5/ptxas_v0.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v1.cu -o build/gemv_v1.o 2> results/sass/r5/ptxas_v1.txt || (cat results/sass/r5/ptxas_v1.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_registry.cu -o build/gemv_registry.o
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v1late.cu -o build/gemv_v1late.o 2> results/sass/r5/ptxas_v1late.txt || (cat results/sass/r5/ptxas_v1late.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v2_mxfp4.cu -o build/gemv_v2_mxfp4.o 2> results/sass/r5/ptxas_v2_mxfp4.txt || (cat results/sass/r5/ptxas_v2_mxfp4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v2_mxint4.cu -o build/gemv_v2_mxint4.o 2> results/sass/r5/ptxas_v2_mxint4.txt || (cat results/sass/r5/ptxas_v2_mxint4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v2_int4.cu -o build/gemv_v2_int4.o 2> results/sass/r5/ptxas_v2_int4.txt || (cat results/sass/r5/ptxas_v2_int4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_mxfp4_acc32.cu -o build/gemv_v3_mxfp4_acc32.o 2> results/sass/r5/ptxas_v3_mxfp4_acc32.txt || (cat results/sass/r5/ptxas_v3_mxfp4_acc32.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_mxint4_acc32.cu -o build/gemv_v3_mxint4_acc32.o 2> results/sass/r5/ptxas_v3_mxint4_acc32.txt || (cat results/sass/r5/ptxas_v3_mxint4_acc32.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_int4g32_acc32.cu -o build/gemv_v3_int4g32_acc32.o 2> results/sass/r5/ptxas_v3_int4g32_acc32.txt || (cat results/sass/r5/ptxas_v3_int4g32_acc32.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_int4g128_acc32.cu -o build/gemv_v3_int4g128_acc32.o 2> results/sass/r5/ptxas_v3_int4g128_acc32.txt || (cat results/sass/r5/ptxas_v3_int4g128_acc32.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_mxfp4_x4.cu -o build/gemv_v3_mxfp4_x4.o 2> results/sass/r5/ptxas_v3_mxfp4_x4.txt || (cat results/sass/r5/ptxas_v3_mxfp4_x4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_mxint4_x4.cu -o build/gemv_v3_mxint4_x4.o 2> results/sass/r5/ptxas_v3_mxint4_x4.txt || (cat results/sass/r5/ptxas_v3_mxint4_x4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_int4g32_x4.cu -o build/gemv_v3_int4g32_x4.o 2> results/sass/r5/ptxas_v3_int4g32_x4.txt || (cat results/sass/r5/ptxas_v3_int4g32_x4.txt; false)
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -c src/gemv_v3_int4g128_x4.cu -o build/gemv_v3_int4g128_x4.o 2> results/sass/r5/ptxas_v3_int4g128_x4.txt || (cat results/sass/r5/ptxas_v3_int4g128_x4.txt; false)
+ptxas info    : 0 bytes gmem
+ar rcs build/libgemv.a build/gemv_v0.o build/gemv_v1.o build/gemv_registry.o build/gemv_v1late.o build/gemv_v2_mxfp4.o build/gemv_v2_mxint4.o build/gemv_v2_int4.o build/gemv_v3_mxfp4_acc32.o build/gemv_v3_mxint4_acc32.o build/gemv_v3_int4g32_acc32.o build/gemv_v3_int4g128_acc32.o build/gemv_v3_mxfp4_x4.o build/gemv_v3_mxint4_x4.o build/gemv_v3_int4g32_x4.o build/gemv_v3_int4g128_x4.o
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/ref_selfcheck.cu build/libgemv.a -o build/ref_selfcheck -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/list_kernels.cu build/libgemv.a -o build/list_kernels -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_decode.cu build/libgemv.a -o build/test_decode -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_golden.cu build/libgemv.a -o build/test_golden -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_args.cu build/libgemv.a -o build/test_args -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_random.cu build/libgemv.a -o build/test_random -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/dev_timing.cu build/libgemv.a -o build/dev_timing -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_layout.cu build/libgemv.a -o build/test_layout -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_grid.cu build/libgemv.a -o build/test_grid -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_g2s.cu build/libgemv.a -o build/test_g2s -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/v3_occupancy.cu build/libgemv.a -o build/v3_occupancy -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/v3_sweep.cu build/libgemv.a -o build/v3_sweep -lpthread
+nvcc -std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true -Isrc -Itests tests/test_repeat.cu build/libgemv.a -o build/test_repeat -lpthread
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z11spin_kernelPfx' for 'sm_120'
+ptxas info    : Function properties for _Z11spin_kernelPfx
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 2.718 ms
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt3EL4Path3EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt3EL4Path3EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 0 barriers
+ptxas info    : Compile time = 4.267 ms
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt2EL4Path3EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt2EL4Path3EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, used 0 barriers
+ptxas info    : Compile time = 3.252 ms
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt1EL4Path3EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt1EL4Path3EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers, used 0 barriers
+ptxas info    : Compile time = 2.279 ms
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt0EL4Path2EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt0EL4Path2EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 1 barriers, 32 bytes smem
+ptxas info    : Compile time = 3.294 ms
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt0EL4Path1EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt0EL4Path1EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 2.755 ms
+ptxas info    : Compiling entry function '_Z5k_l1aIL3Fmt0EL4Path0EEvPKjS3_PKiPjS6_i' for 'sm_120'
+ptxas info    : Function properties for _Z5k_l1aIL3Fmt0EL4Path0EEvPKjS3_PKiPjS6_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 20 registers, used 0 barriers
+ptxas info    : Compile time = 2.415 ms
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z12k_int_weightIL3Fmt3EEvPKjPKtPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z12k_int_weightIL3Fmt3EEvPKjPKtPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 1.616 ms
+ptxas info    : Compiling entry function '_Z12k_int_weightIL3Fmt2EEvPKjPKtPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z12k_int_weightIL3Fmt2EEvPKjPKtPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers, used 0 barriers
+ptxas info    : Compile time = 4.130 ms
+ptxas info    : Compiling entry function '_Z11k_mx_weightIL3Fmt1EEvPj' for 'sm_120'
+ptxas info    : Function properties for _Z11k_mx_weightIL3Fmt1EEvPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 3.255 ms
+ptxas info    : Compiling entry function '_Z11k_mx_weightIL3Fmt0EEvPj' for 'sm_120'
+ptxas info    : Function properties for _Z11k_mx_weightIL3Fmt0EEvPj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 1.335 ms
+ptxas info    : Compiling entry function '_Z11k_elem_byteIL3Fmt3EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_byteIL3Fmt3EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 1.316 ms
+ptxas info    : Compiling entry function '_Z11k_elem_wordIL3Fmt3EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_wordIL3Fmt3EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.924 ms
+ptxas info    : Compiling entry function '_Z11k_elem_byteIL3Fmt2EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_byteIL3Fmt2EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 0.910 ms
+ptxas info    : Compiling entry function '_Z11k_elem_wordIL3Fmt2EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_wordIL3Fmt2EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.872 ms
+ptxas info    : Compiling entry function '_Z11k_elem_byteIL3Fmt1EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_byteIL3Fmt1EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 0.996 ms
+ptxas info    : Compiling entry function '_Z11k_elem_wordIL3Fmt1EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_wordIL3Fmt1EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.873 ms
+ptxas info    : Compiling entry function '_Z11k_elem_byteIL3Fmt0EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_byteIL3Fmt0EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.920 ms
+ptxas info    : Compiling entry function '_Z11k_elem_wordIL3Fmt0EEvPKjPKiPji' for 'sm_120'
+ptxas info    : Function properties for _Z11k_elem_wordIL3Fmt0EEvPKjPKiPji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers, used 0 barriers
+ptxas info    : Compile time = 0.894 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt3EL4Path3EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt3EL4Path3EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 1.782 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt2EL4Path3EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt2EL4Path3EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 1.757 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt1EL4Path3EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt1EL4Path3EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 1.612 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt0EL4Path2EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt0EL4Path2EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 1 barriers, 32 bytes smem
+ptxas info    : Compile time = 2.465 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt0EL4Path1EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt0EL4Path1EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers, used 0 barriers
+ptxas info    : Compile time = 1.830 ms
+ptxas info    : Compiling entry function '_Z9k_v2_pairIL3Fmt0EL4Path0EEvPKjPKiS5_Pji' for 'sm_120'
+ptxas info    : Function properties for _Z9k_v2_pairIL3Fmt0EL4Path0EEvPKjPKiS5_Pji
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 1.833 ms
+ptxas info    : Compiling entry function '_Z6k_e8m0Pj' for 'sm_120'
+ptxas info    : Function properties for _Z6k_e8m0Pj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 10 registers, used 0 barriers
+ptxas info    : Compile time = 0.872 ms
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem
+ptxas info    : 0 bytes gmem

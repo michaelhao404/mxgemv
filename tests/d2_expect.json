@@ -1,0 +1,11 @@
+{
+ "description": "D2 expectation overrides (PLAN_1 T2, finding C-1). Default expectation: y == y_ref.f16 (+0 == -0, NaN == any NaN). For kernels that apply the E8M0 scale per element in FP32 (V0, V1), row 2 of dec_exh_mxfp4 and dec_exh_mxint4 has scale 0xFE (2^127) in unit 0; 2^127*e overflows FP32 for |e| >= 2 with both signs, so the in-block sum is inf - inf = NaN, while y_ref.f16 is +-inf. Those 4 outputs (row 2, b = 0..3) are expected NaN. No other output is overridden. Kernels with late (per-unit) scaling have no override. Kernel criterion (the definition of per-element scaling, read by both members' test programs): registry version <= applies_max_version and variant name not ending in applies_excluded_variant_suffix (V0, V1; not V1late, V2, V3).",
+ "source": "orchestration_a/PLAN_1.md sec. 1.3 C-1 and sec. 4 T2; emulation orchestration_a/planner_R1_emul.out",
+ "applies_to_scaling": "per_element",
+ "applies_max_version": 1,
+ "applies_excluded_variant_suffix": "late",
+ "overrides": [
+  {"case": "dec_exh_mxfp4", "row": 2, "b": [0, 1, 2, 3], "expect": "NaN"},
+  {"case": "dec_exh_mxint4", "row": 2, "b": [0, 1, 2, 3], "expect": "NaN"}
+ ]
+}

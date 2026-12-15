@@ -1,0 +1,24 @@
+{
+ "B": 2,
+ "K": 256,
+ "N": 8,
+ "case": "exact_mxint4",
+ "files": {
+  "W_mma16.u8": "97665df5050932acc1f8c52aff4258c97de7fc9587aa70089a043545d2a0c144",
+  "W_plain.u8": "93a475b83402b4c9103aac1926c544928365efe8da76d95c99299fc59f305f0c",
+  "W_repacked.u8": "bba023ac38753c05c61c70992cc67a7bceb7a5d7fb87b84a91147f531285a19a",
+  "Wdec.f64": "9d797de9fc4d3b6eec307c52d570b0f5ecefee596cf132ecb3504f5350742c47",
+  "Wf.f32": "678bbef1ce3c296ce08628b6d2ce61ddb7ba16283781f119d27dd5fb90a75f26",
+  "scales.u8": "8faf2d8ecff58e5d400391e05fa45db47252bd9742bde26e54813116a622b0af",
+  "x.f16": "cf49716b87cd4ae2c56641bcb2b9e4b5ba6218a1e0b9988e7a59bd9cc346c284",
+  "y_ref.f16": "3acfcff41dbac72126f025d9b557b85d615657e181d406547bb2f095c93bb4a2",
+  "y_ref.f64": "d9726a00bd4a85c25bd0ff78c545aec4fec73ed0ad282114ee82737ea794d7c5"
+ },
+ "format": "mxint4",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "every |w*x| multiple of 2^-2 and sum_k |w x| <= 512 per output, so every partial sum in any order is exact in FP16 (and FP32); y is bit-exact for any correct kernel",
+ "packer_contract": true,
+ "seed": 20261127009
+}

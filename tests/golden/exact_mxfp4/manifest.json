@@ -1,0 +1,24 @@
+{
+ "B": 2,
+ "K": 256,
+ "N": 8,
+ "case": "exact_mxfp4",
+ "files": {
+  "W_mma16.u8": "24218450be59caa9eeb97dc76922f0436f562725b9ecdb14584005df03f5d83a",
+  "W_plain.u8": "f218dc11d0b5493facd826cafab1d556f410f39cf9cddc90de240bf844f36a03",
+  "W_repacked.u8": "8650bb89978b43b6d0d4752e0527be6c9882e0113d8c47d93975719c6d973142",
+  "Wdec.f64": "1b1bc3974de616676552bc7be364fa1a8bd8fcd48ffd389f78389b08b49ab9e9",
+  "Wf.f32": "c835ee303021be1a09d25082759cc6fe009fd49b102fc49a4ea3eff91f20647e",
+  "scales.u8": "668009fab0c673e9da6bb9294ae84ba824c27e8858afa0f6e70ae4a1dc1c8864",
+  "x.f16": "ea85996756cd1ccab2233c796969455a20563b81434a8cb62b9272136624078e",
+  "y_ref.f16": "f72925f90a2431f19a88a15bd75121b60a8bc7bdf69b110089dc1a1f60e47d7f",
+  "y_ref.f64": "5e1d112446c00e0966b2989ac9689dba3d35db6e7c02e1265d32dc2ac9c35d8b"
+ },
+ "format": "mxfp4",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "every |w*x| multiple of 2^-2 and sum_k |w x| <= 512 per output, so every partial sum in any order is exact in FP16 (and FP32); y is bit-exact for any correct kernel",
+ "packer_contract": true,
+ "seed": 20261127004
+}

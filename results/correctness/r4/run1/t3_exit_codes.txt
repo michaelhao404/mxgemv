@@ -1,0 +1,9 @@
+list_kernels exit 0
+ref_selfcheck exit 0
+test_decode exit 0
+test_layout exit 0
+test_golden exit 1
+test_grid exit 0
+test_g2s exit 0
+test_args exit 1
+test_random exit 1

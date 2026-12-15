@@ -1,0 +1,7 @@
+# v4_acc_error (NON-GATING) 2026-12-01 19:23:36 Asia/Taipei GPU NVIDIA GeForce RTX 5070 Ti; tolerance tests/tolerance.json git hash-object=26b6cdf9c108a303369749dce7eb60f3cad0c41d (read only); r = err/(u32*S); group seeds 20261130000+1000003*(16*fmt+class)+chunk(4096 groups); row seeds 20261130500+16*fmt+class
+case,exact,V4_mma,r_V4,r_V4_over_c_blk,V3_fma_emul,r_V3
+"31 x 0.249U",16384.015077590942,16384,15.4394,0.7720,16384.0117,3.4394
+"31 x 0.749U",16384.045351028442,16384.0293,16.4394,0.8220,16384.0488,3.5605
+"mma0 15 x 0.499U; mma1 13 x 0.499U + 3 x 0.749U",16384.031679153442,16384.0137,18.4394,0.9220,16384.0254,6.4394
+"mirror (all negative) of the previous",-16384.031679153442,-16384.0137,18.4394,0.9220,-16384.0254,6.4394
+"mma0 15 x 0.2499U; mma1 16 x 0.2499U (fp16 rounds 0.2499U)",16384.015129327774,16384,15.4924,0.7746,16384.0117,3.4924

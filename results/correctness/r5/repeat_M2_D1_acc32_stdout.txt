@@ -1,0 +1,49 @@
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.761e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.57s
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:1:4:128: R=4 BD=128 XS=REG grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.761e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.62s
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:1:8:128: R=8 BD=128 XS=REG grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.761e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.56s
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:8:1:128: R=1 BD=128 XS=SMEM grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.760e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.40s
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:8:4:128: R=4 BD=128 XS=SMEM grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.760e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.38s
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:8:8:128: R=8 BD=128 XS=SMEM grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.760e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=1.06s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.875e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.54s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:1:4:128: R=4 BD=128 XS=REG grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.875e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.50s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:1:8:128: R=8 BD=128 XS=REG grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.875e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.57s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:8:1:128: R=1 BD=128 XS=SMEM grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.459e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.24s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:8:4:128: R=4 BD=128 XS=SMEM grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.459e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.45s
+M2 gemv_mxint4_v3_magicx4acc32:64:1024:8:8:128: R=8 BD=128 XS=SMEM grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.459e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.91s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.579e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.37s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:1:4:128: R=4 BD=128 XS=REG grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.579e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.60s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:1:8:128: R=8 BD=128 XS=REG grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.579e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.47s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:8:1:128: R=1 BD=128 XS=SMEM grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.534e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.42s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:8:4:128: R=4 BD=128 XS=SMEM grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.534e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.80s
+M2 gemv_int4g32_v3_magicx4acc32:64:1024:8:8:128: R=8 BD=128 XS=SMEM grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.534e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=1.26s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.708e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.64s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:1:4:128: R=4 BD=128 XS=REG grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.708e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.61s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:1:8:128: R=8 BD=128 XS=REG grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.708e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.72s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:8:1:128: R=1 BD=128 XS=SMEM grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.782e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.74s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:8:4:128: R=4 BD=128 XS=SMEM grid=4 rows_per_block=16 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.782e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.89s
+M2 gemv_int4g128_v3_magicx4acc32:64:1024:8:8:128: R=8 BD=128 XS=SMEM grid=2 rows_per_block=32 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=4.782e-01)
+  launches=5000 events=0 unwritten=0 first=-1 errors=none wall=0.79s
+TOTAL mode=M2 launches=120000 events=0 unwritten=0 errors=0 y0_fail=0 skipped=0 spins=0

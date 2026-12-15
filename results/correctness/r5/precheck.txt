@@ -1,0 +1,11 @@
+# R5 T0 precheck 2026-11-28 03:34:55 Asia/Taipei
+## git branch
+member-a
+## git status --porcelain (empty = clean)
+?? results/correctness/r5/
+## git rev-parse kernel-freeze
+60545a16945400b5a31b72feafb0e17f8e4bee04
+## expected 60545a16945400b5a31b72feafb0e17f8e4bee04
+## git diff 60545a1 -- src tests/tolerance.json tests/golden | wc -l
+0
+- note: porcelain shows only results/correctness/r5/ (created by T0 itself before this check); tree was clean at session start (git status: 'nothing to commit, working tree clean')

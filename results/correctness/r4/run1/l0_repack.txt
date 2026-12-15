@@ -1,0 +1,23 @@
+# L0 host repack check 2026-11-28 02:30:59 Asia/Taipei; repack_plain() from tests/common/repack.h (PACKING.md sec. 3.2)
+PASS worked_example plain=0x76543210 -> repacked=0x75316420 bytes 20 64 31 75 (expected 0x75316420, bytes 20 64 31 75)
+PASS dec_exh_mxfp4      bytes=512 golden_bytes=512 byte_mismatches=0
+PASS dec_exh_mxint4     bytes=512 golden_bytes=512 byte_mismatches=0
+PASS dec_exh_int4g32    bytes=512 golden_bytes=512 byte_mismatches=0
+PASS dec_exh_int4g128   bytes=512 golden_bytes=512 byte_mismatches=0
+PASS exact_mxfp4        bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS exact_mxint4       bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS exact_int4g32      bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS exact_int4g128     bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS gemv_mxfp4_b1      bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_mxfp4_b8      bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_mxint4_b1     bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_mxint4_b8     bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_int4g32_b1    bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_int4g32_b8    bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_int4g128_b1   bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS gemv_int4g128_b8   bytes=4096 golden_bytes=4096 byte_mismatches=0
+PASS quant_mxfp4        bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS quant_mxint4       bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS quant_int4g32      bytes=1024 golden_bytes=1024 byte_mismatches=0
+PASS quant_int4g128     bytes=1024 golden_bytes=1024 byte_mismatches=0
+# L0 summary: 21/21 PASS

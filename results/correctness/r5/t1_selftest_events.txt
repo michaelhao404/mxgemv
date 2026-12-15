@@ -1,0 +1,4 @@
+# test_repeat events 2026-11-28 03:37:10 Asia/Taipei mode=T reps=10
+EVENT gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128 mode=T R=1 BD=128 XS=REG rows_per_block=4 rep=10 time=2026-11-28 03:37:10.980 Asia/Taipei differing=1 sentinel=0 runs: [idx 32..32 b=0 n=32..32 blocks=8..8 sentinel=0/1 wholeblocks=0] nruns=1
+  first values: 32:0xd759(y0 0xd758)
+# total launches=11 events=0

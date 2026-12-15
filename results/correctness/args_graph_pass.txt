@@ -1,0 +1,8 @@
+gemv_mxfp4_v0_lut A1=1 G2=1
+gemv_mxint4_v0_shift A1=1 G2=1
+gemv_int4g32_v0_shift A1=1 G2=1
+gemv_int4g128_v0_shift A1=1 G2=1
+gemv_mxfp4_v1_lut A1=1 G2=1
+gemv_mxint4_v1_shift A1=1 G2=1
+gemv_int4g32_v1_shift A1=1 G2=1
+gemv_int4g128_v1_shift A1=1 G2=1

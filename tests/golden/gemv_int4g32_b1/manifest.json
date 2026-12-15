@@ -1,0 +1,25 @@
+{
+ "B": 1,
+ "K": 512,
+ "N": 16,
+ "case": "gemv_int4g32_b1",
+ "files": {
+  "W_mma16.u8": "dcaedf7e80edd14c12aa286fd173ef2170ff0551251b446a31805773889b066e",
+  "W_plain.u8": "e19b7868b46d295a430f08521c356b2bdb4cef491f040c5525a2339901ef251f",
+  "W_repacked.u8": "322de766cf9a1e345b3ee0b6fd61c3f9a638e75ec9208f02110b215dc151a01a",
+  "Wdec.f64": "8dcd6b6189ba39c9208e1be39c6ce2e11fa4574d8a592497820317a98f2d5b22",
+  "Wf.f32": "61d31ed3e1137304c034d96552c79630078a70ab49beda69106ff8d5c9f5b36a",
+  "scales.f16": "c8f51610ddd76a8a09cc3ca789c941dbb500b8cf983b693b753fb134929d0a45",
+  "x.f16": "783f7f9cc30a7f13a34cf5a84114172c5aee15e337dc2e83239f61f73c0efbd7",
+  "y_ref.f16": "8681da455c3b83377fdd5dfb39854dfd009e9a7f2cba7b21ca4b769c03d6dc9e",
+  "y_ref.f64": "980598779faa9abd6592263bd05c8c932a490476cc8fb29862abc30f463c703b",
+  "zeros.u8": "d0f27b3690dfc7afe2565ac1cee94be0d1bc42677b8183b0c0020183772fb10c"
+ },
+ "format": "int4g32",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "random normal weights via packer; x sigma per row: [1.0]",
+ "packer_contract": true,
+ "seed": 20261127012
+}

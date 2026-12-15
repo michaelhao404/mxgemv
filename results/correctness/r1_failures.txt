@@ -1,0 +1,2 @@
+# R1 failing outputs (empty except this line if none)
+gemv_int4g32_v1_shift draw=5 b=4 n=15482 y=0xfc00 (-inf) ref=-65519.95585360378 fp16(ref)=0xfbff S=3553622.0378123447 bound=125.83354668299252

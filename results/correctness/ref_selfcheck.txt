@@ -1,0 +1,22 @@
+# ref_selfcheck 2026-11-28 01:14:40 Asia/Taipei; rule: fp16(y_cpp)==y_ref.f16 (+-0 equal, NaN=NaN) and |y_cpp-y_ref.f64|<=2^-50*S
+PASS dec_exh_mxfp4      N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_mxint4     N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_int4g32    N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_int4g128   N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_mxfp4        N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_mxint4       N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_int4g32      N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_int4g128     N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxfp4_b1      N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxfp4_b8      N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxint4_b1     N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxint4_b8     N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g32_b1    N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g32_b8    N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g128_b1   N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g128_b8   N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_mxfp4        N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_mxint4       N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_int4g32      N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_int4g128     N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+summary: 20/20 PASS

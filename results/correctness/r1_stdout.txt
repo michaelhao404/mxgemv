@@ -1,0 +1,6 @@
+format mxfp4 done
+format mxint4 done
+FAIL gemv_int4g32_v1_shift draw 5 (tolerance)
+format int4g32 done
+format int4g128 done
+R1 failing (kernel,draw) rows: 1

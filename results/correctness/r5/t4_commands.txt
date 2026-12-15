@@ -1,0 +1,5 @@
+[2026-11-28 03:42:43] START (timeout 180s) build/test_repeat M2+S 20000 results/correctness/r5/repeat_M2_S_D4.csv results/correctness/r5/repeat_M2_S_D4_events.txt @results/correctness/r5/spec_D4.txt
+[2026-11-28 03:42:51] END exit=0 wall_s=8
+[2026-11-28 03:42:51] START (timeout 172s) build/test_repeat M0+S 20000 results/correctness/r5/repeat_M0_S_D4.csv results/correctness/r5/repeat_M0_S_D4_events.txt @results/correctness/r5/spec_D4.txt
+[2026-11-28 03:42:59] END exit=0 wall_s=8
+T4 total wall 16 s

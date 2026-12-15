@@ -1,0 +1,12 @@
+# T1 self-test 2026-11-28 03:37:10 Asia/Taipei, GPU 0 (BUSY, dev)
+$ CUDA_VISIBLE_DEVICES=0 build/test_repeat T 10 results/correctness/r5/t1_selftest.csv results/correctness/r5/t1_selftest_events.txt gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128
+T gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.761e-01)
+  launches=11 events=1 unwritten=0 first=10 errors=none wall=0.01s
+SELFTEST gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128: 10 clean reps -> 0 events; flipped-y0 compare -> events=1 (expected 1) -> PASS
+TOTAL mode=T launches=11 events=0 unwritten=0 errors=0 y0_fail=0 skipped=0 spins=0
+exit 0
+$ build/test_repeat M2 10 ... (plain M2, 10 reps)
+M2 gemv_mxfp4_v3_bitopx4acc32:64:1024:1:1:128: R=1 BD=128 XS=REG grid=16 rows_per_block=4 y0_tol_pass=1 (fail=0 sentinel=0 max_ratio=3.761e-01)
+  launches=10 events=0 unwritten=0 first=-1 errors=none wall=0.01s
+TOTAL mode=M2 launches=10 events=0 unwritten=0 errors=0 y0_fail=0 skipped=0 spins=0
+exit 0

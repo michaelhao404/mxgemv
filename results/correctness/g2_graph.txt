@@ -1,0 +1,20 @@
+# G2 graph capture 2026-11-28 01:14:40 Asia/Taipei: cudaStreamBeginCapture(Global) on a created stream, instantiate, launch;
+# output must be bit-identical to a direct launch. Problem: gen_problem(N=64,K=1024, uniform codes, normal x, seed=20261128500)
+kernel,B,BD,capture,instantiate,launch,bit_identical,pass
+gemv_mxfp4_v0_lut,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxfp4_v0_lut,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v0_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v0_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v0_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v0_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v0_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v0_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxfp4_v1_lut,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxfp4_v1_lut,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v1_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v1_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v1_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v1_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v1_shift,1,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v1_shift,8,128,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+G2 total=16 failures=0 -> PASS

@@ -1,0 +1,4 @@
+case=gemv_int4g32_b8 format=int4g32 N=16 K=512 B=8 max |exact unscaled in-unit partial (running sum or half2 lane sum)| = 81845.8 at (b,n,u)=(6, 2, 15); FP16 max finite 65504
+case=gemv_int4g128_b8 format=int4g128 N=16 K=512 B=8 max |exact unscaled in-unit partial (running sum or half2 lane sum)| = 51833.5 at (b,n,u)=(6, 6, 9); FP16 max finite 65504
+case=gemv_mxfp4_b8 format=mxfp4 N=16 K=512 B=8 max |exact unscaled in-unit partial (running sum or half2 lane sum)| = 48635.1 at (b,n,u)=(6, 9, 14); FP16 max finite 65504
+case=gemv_mxint4_b8 format=mxint4 N=16 K=512 B=8 max |exact unscaled in-unit partial (running sum or half2 lane sum)| = 74569.4 at (b,n,u)=(6, 11, 4); FP16 max finite 65504

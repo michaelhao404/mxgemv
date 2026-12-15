@@ -1,0 +1,4 @@
+# Number of member-A kernels the registry must contain (names starting with gemv_). run_tests reads the first non-comment line.
+# 48 = V0..V3 (44) + 4 V4 entries (A, V4-Freeze d3774b8). When A adds kernels change ONLY this number.
+# MXB_EXPECTED_A_KERNELS in the environment overrides the file (for experiments).
+48

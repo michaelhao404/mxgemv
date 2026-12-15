@@ -1,0 +1,49 @@
+fmt,N,K,B,l2_state,timing_mode,v3_us,v4_us,v4_over_v3,recommend
+int4g128,4096,4096,1,cold,event,16.224,16.224,1.000,tie
+int4g128,4096,4096,1,warm,graph,6.583,6.207,0.943,tie
+int4g128,4096,4096,2,cold,event,18.272,16.224,0.888,tie
+int4g128,4096,4096,2,warm,graph,8.126,6.604,0.813,tie
+int4g128,4096,4096,4,cold,event,22.304,18.240,0.818,tie
+int4g128,4096,4096,4,warm,graph,10.984,6.123,0.557,V4
+int4g128,4096,4096,8,cold,event,36.864,18.240,0.495,V4
+int4g128,4096,4096,8,warm,graph,28.700,6.342,0.221,V4
+int4g128,4096,4096,16,cold,event,102.400,,,V3 (V4 n/a)
+int4g128,4096,4096,16,warm,graph,98.050,,,V3 (V4 n/a)
+int4g128,4096,4096,32,cold,event,196.736,,,V3 (V4 n/a)
+int4g128,4096,4096,32,warm,graph,194.048,,,V3 (V4 n/a)
+int4g128,14336,4096,1,cold,event,47.040,47.104,1.001,tie
+int4g128,14336,4096,1,warm,graph,23.121,23.868,1.032,tie
+int4g128,14336,4096,2,cold,event,51.136,47.104,0.921,tie
+int4g128,14336,4096,2,warm,graph,23.254,24.650,1.060,tie
+int4g128,14336,4096,4,cold,event,61.440,45.120,0.734,V4
+int4g128,14336,4096,4,warm,graph,44.706,20.837,0.466,V4
+int4g128,14336,4096,8,cold,event,116.704,49.120,0.421,V4
+int4g128,14336,4096,8,warm,graph,100.244,25.888,0.258,V4
+int4g128,14336,4096,16,cold,event,319.520,,,V3 (V4 n/a)
+int4g128,14336,4096,16,warm,graph,317.307,,,V3 (V4 n/a)
+int4g128,14336,4096,32,cold,event,632.128,,,V3 (V4 n/a)
+int4g128,14336,4096,32,warm,graph,632.677,,,V3 (V4 n/a)
+mxfp4,4096,4096,1,cold,event,16.448,16.224,0.986,tie
+mxfp4,4096,4096,1,warm,graph,8.266,6.848,0.828,tie
+mxfp4,4096,4096,2,cold,event,20.320,16.224,0.798,tie
+mxfp4,4096,4096,2,warm,graph,13.919,6.877,0.494,V4
+mxfp4,4096,4096,4,cold,event,22.336,16.288,0.729,V4
+mxfp4,4096,4096,4,warm,graph,12.597,6.890,0.547,V4
+mxfp4,4096,4096,8,cold,event,36.832,18.272,0.496,V4
+mxfp4,4096,4096,8,warm,graph,27.392,6.910,0.252,V4
+mxfp4,4096,4096,16,cold,event,96.288,,,V3 (V4 n/a)
+mxfp4,4096,4096,16,warm,graph,92.321,,,V3 (V4 n/a)
+mxfp4,4096,4096,32,cold,event,198.656,,,V3 (V4 n/a)
+mxfp4,4096,4096,32,warm,graph,194.340,,,V3 (V4 n/a)
+mxfp4,14336,4096,1,cold,event,47.104,49.152,1.043,tie
+mxfp4,14336,4096,1,warm,graph,23.194,25.299,1.091,tie
+mxfp4,14336,4096,2,cold,event,51.200,48.992,0.957,tie
+mxfp4,14336,4096,2,warm,graph,26.808,21.330,0.796,V4
+mxfp4,14336,4096,4,cold,event,59.392,49.120,0.827,V4
+mxfp4,14336,4096,4,warm,graph,37.341,21.249,0.569,V4
+mxfp4,14336,4096,8,cold,event,108.544,49.184,0.453,V4
+mxfp4,14336,4096,8,warm,graph,97.994,23.332,0.238,V4
+mxfp4,14336,4096,16,cold,event,321.536,,,V3 (V4 n/a)
+mxfp4,14336,4096,16,warm,graph,318.044,,,V3 (V4 n/a)
+mxfp4,14336,4096,32,cold,event,634.464,,,V3 (V4 n/a)
+mxfp4,14336,4096,32,warm,graph,633.144,,,V3 (V4 n/a)

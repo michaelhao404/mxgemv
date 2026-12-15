@@ -1,0 +1,18 @@
+[2026-11-28 03:37:55] START compute-sanitizer --tool memcheck --leak-check full --error-exitcode 99 --log-file results/correctness/r5/sanitizer/memcheck_grid.log build/test_grid <scratch>/san/memcheck_grid
+[2026-11-28 03:38:06] END exit=0 wall_s=
+[2026-11-28 03:38:06] START compute-sanitizer --tool memcheck --leak-check full --error-exitcode 99 --log-file results/correctness/r5/sanitizer/memcheck_args.log build/test_args <scratch>/san/memcheck_args
+[2026-11-28 03:38:12] END exit=0 wall_s=
+[2026-11-28 03:38:12] START compute-sanitizer --tool memcheck --leak-check full --error-exitcode 99 --log-file results/correctness/r5/sanitizer/memcheck_g2s.log build/test_g2s <scratch>/san/memcheck_g2s
+[2026-11-28 03:38:13] END exit=0 wall_s=
+[2026-11-28 03:38:13] START compute-sanitizer --tool memcheck --leak-check full --error-exitcode 99 --log-file results/correctness/r5/sanitizer/memcheck_repeat.log build/test_repeat M3 3 <scratch>/san/memcheck_repeat/repeat.csv <scratch>/san/memcheck_repeat/repeat_events.txt @results/correctness/r5/spec_sanitize.txt
+[2026-11-28 03:38:15] END exit=0 wall_s=
+[2026-11-28 03:38:15] START compute-sanitizer --tool racecheck --racecheck-report all --racecheck-detect-level warn --error-exitcode 99 --log-file results/correctness/r5/sanitizer/racecheck_grid.log build/test_grid <scratch>/san/racecheck_grid
+[2026-11-28 03:38:46] END exit=0 wall_s=
+[2026-11-28 03:38:46] START compute-sanitizer --tool racecheck --racecheck-report all --racecheck-detect-level warn --error-exitcode 99 --log-file results/correctness/r5/sanitizer/racecheck_g2s.log build/test_g2s <scratch>/san/racecheck_g2s
+[2026-11-28 03:38:49] END exit=0 wall_s=
+[2026-11-28 03:38:49] START compute-sanitizer --tool synccheck  --error-exitcode 99 --log-file results/correctness/r5/sanitizer/synccheck_grid.log build/test_grid <scratch>/san/synccheck_grid
+[2026-11-28 03:38:56] END exit=0 wall_s=
+[2026-11-28 03:38:56] START compute-sanitizer --tool synccheck  --error-exitcode 99 --log-file results/correctness/r5/sanitizer/synccheck_repeat.log build/test_repeat M3 3 <scratch>/san/synccheck_repeat/repeat.csv <scratch>/san/synccheck_repeat/repeat_events.txt @results/correctness/r5/spec_sanitize.txt
+[2026-11-28 03:38:58] END exit=0 wall_s=
+[2026-11-28 03:38:58] START compute-sanitizer --tool initcheck  --error-exitcode 99 --log-file results/correctness/r5/sanitizer/initcheck_grid.log build/test_grid <scratch>/san/initcheck_grid
+[2026-11-28 03:39:07] END exit=0 wall_s=

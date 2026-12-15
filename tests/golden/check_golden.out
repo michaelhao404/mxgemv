@@ -1,0 +1,273 @@
+PASS sec6.5             mxfp4 example              [127] [6, 10, 1, 15]
+PASS sec6.5             mxint4 example             [127] [5, 15, 0, 8]
+PASS sec3.2             plain word                 10325476
+PASS sec3.2             repacked word              20643175
+PASS sec4               4096x4096 sizes            (8388608, 524288, 262144, 131072)
+INFO sizes N=4096 K=4096: W=8388608 B; +E8M0=524288 B (total 8.500 MiB); +g32 s/z=1572864 B (total 9.500 MiB); +g128 s/z=393216 B (total 8.375 MiB)
+INFO sizes N=14336 K=4096: W=29360128 B; +E8M0=1835008 B (total 29.750 MiB); +g32 s/z=5505024 B (total 33.250 MiB); +g128 s/z=1376256 B (total 29.312 MiB)
+INFO sizes N=28672 K=8192: W=117440512 B; +E8M0=7340032 B (total 119.000 MiB); +g32 s/z=22020096 B (total 133.000 MiB); +g128 s/z=5505024 B (total 117.250 MiB)
+PASS dec_exh_int4g128   sha256                     
+PASS dec_exh_int4g128   sizes                      
+PASS dec_exh_int4g128   W size                     
+PASS dec_exh_int4g128   decode plain==repack       
+PASS dec_exh_int4g128   repack(plain)==file        
+PASS dec_exh_int4g128   plain roundtrip            
+PASS dec_exh_int4g128   W_mma16 present+size       
+PASS dec_exh_int4g128   decode mma16==plain        duplicates=0
+PASS dec_exh_int4g128   Wdec bit-exact             
+PASS dec_exh_int4g128   y_ref bit-exact            
+PASS dec_exh_int4g128   y_ref.f16                  
+PASS dec_exh_int4g128   coverage 16x(t,m)          
+PASS dec_exh_int4g32    sha256                     
+PASS dec_exh_int4g32    sizes                      
+PASS dec_exh_int4g32    W size                     
+PASS dec_exh_int4g32    decode plain==repack       
+PASS dec_exh_int4g32    repack(plain)==file        
+PASS dec_exh_int4g32    plain roundtrip            
+PASS dec_exh_int4g32    W_mma16 present+size       
+PASS dec_exh_int4g32    decode mma16==plain        duplicates=0
+PASS dec_exh_int4g32    Wdec bit-exact             
+PASS dec_exh_int4g32    y_ref bit-exact            
+PASS dec_exh_int4g32    y_ref.f16                  
+PASS dec_exh_int4g32    coverage 16x(t,m)          
+PASS dec_exh_mxfp4      sha256                     
+PASS dec_exh_mxfp4      sizes                      
+PASS dec_exh_mxfp4      W size                     
+PASS dec_exh_mxfp4      decode plain==repack       
+PASS dec_exh_mxfp4      repack(plain)==file        
+PASS dec_exh_mxfp4      plain roundtrip            
+PASS dec_exh_mxfp4      W_mma16 present+size       
+PASS dec_exh_mxfp4      decode mma16==plain        duplicates=0
+PASS dec_exh_mxfp4      Wdec bit-exact             
+PASS dec_exh_mxfp4      y_ref bit-exact            
+PASS dec_exh_mxfp4      y_ref.f16                  
+PASS dec_exh_mxfp4      coverage 16x(t,m)          
+PASS dec_exh_mxint4     sha256                     
+PASS dec_exh_mxint4     sizes                      
+PASS dec_exh_mxint4     W size                     
+PASS dec_exh_mxint4     decode plain==repack       
+PASS dec_exh_mxint4     repack(plain)==file        
+PASS dec_exh_mxint4     plain roundtrip            
+PASS dec_exh_mxint4     W_mma16 present+size       
+PASS dec_exh_mxint4     decode mma16==plain        duplicates=0
+PASS dec_exh_mxint4     Wdec bit-exact             
+PASS dec_exh_mxint4     y_ref bit-exact            
+PASS dec_exh_mxint4     y_ref.f16                  
+PASS dec_exh_mxint4     coverage 16x(t,m)          
+PASS exact_int4g128     sha256                     
+PASS exact_int4g128     sizes                      
+PASS exact_int4g128     W size                     
+PASS exact_int4g128     decode plain==repack       
+PASS exact_int4g128     repack(plain)==file        
+PASS exact_int4g128     plain roundtrip            
+PASS exact_int4g128     W_mma16 present+size       
+PASS exact_int4g128     decode mma16==plain        duplicates=0
+PASS exact_int4g128     Wdec bit-exact             
+PASS exact_int4g128     y_ref bit-exact            
+PASS exact_int4g128     y_ref.f16                  
+PASS exact_int4g128     packer reproduces          
+PASS exact_int4g128     zp in 0..15, s>0           
+PASS exact_int4g128     exactness premise          
+PASS exact_int4g32      sha256                     
+PASS exact_int4g32      sizes                      
+PASS exact_int4g32      W size                     
+PASS exact_int4g32      decode plain==repack       
+PASS exact_int4g32      repack(plain)==file        
+PASS exact_int4g32      plain roundtrip            
+PASS exact_int4g32      W_mma16 present+size       
+PASS exact_int4g32      decode mma16==plain        duplicates=0
+PASS exact_int4g32      Wdec bit-exact             
+PASS exact_int4g32      y_ref bit-exact            
+PASS exact_int4g32      y_ref.f16                  
+PASS exact_int4g32      packer reproduces          
+PASS exact_int4g32      zp in 0..15, s>0           
+PASS exact_int4g32      exactness premise          
+PASS exact_mxfp4        sha256                     
+PASS exact_mxfp4        sizes                      
+PASS exact_mxfp4        W size                     
+PASS exact_mxfp4        decode plain==repack       
+PASS exact_mxfp4        repack(plain)==file        
+PASS exact_mxfp4        plain roundtrip            
+PASS exact_mxfp4        W_mma16 present+size       
+PASS exact_mxfp4        decode mma16==plain        duplicates=0
+PASS exact_mxfp4        Wdec bit-exact             
+PASS exact_mxfp4        y_ref bit-exact            
+PASS exact_mxfp4        y_ref.f16                  
+PASS exact_mxfp4        packer reproduces          
+PASS exact_mxfp4        scales in 1..254           
+PASS exact_mxfp4        no -0 code                 
+PASS exact_mxfp4        exactness premise          
+PASS exact_mxint4       sha256                     
+PASS exact_mxint4       sizes                      
+PASS exact_mxint4       W size                     
+PASS exact_mxint4       decode plain==repack       
+PASS exact_mxint4       repack(plain)==file        
+PASS exact_mxint4       plain roundtrip            
+PASS exact_mxint4       W_mma16 present+size       
+PASS exact_mxint4       decode mma16==plain        duplicates=0
+PASS exact_mxint4       Wdec bit-exact             
+PASS exact_mxint4       y_ref bit-exact            
+PASS exact_mxint4       y_ref.f16                  
+PASS exact_mxint4       packer reproduces          
+PASS exact_mxint4       scales in 1..254           
+PASS exact_mxint4       exactness premise          
+PASS gemv_int4g128_b1   sha256                     
+PASS gemv_int4g128_b1   sizes                      
+PASS gemv_int4g128_b1   W size                     
+PASS gemv_int4g128_b1   decode plain==repack       
+PASS gemv_int4g128_b1   repack(plain)==file        
+PASS gemv_int4g128_b1   plain roundtrip            
+PASS gemv_int4g128_b1   W_mma16 present+size       
+PASS gemv_int4g128_b1   decode mma16==plain        duplicates=0
+PASS gemv_int4g128_b1   Wdec bit-exact             
+PASS gemv_int4g128_b1   y_ref bit-exact            
+PASS gemv_int4g128_b1   y_ref.f16                  
+PASS gemv_int4g128_b1   packer reproduces          
+PASS gemv_int4g128_b1   zp in 0..15, s>0           
+PASS gemv_int4g128_b8   sha256                     
+PASS gemv_int4g128_b8   sizes                      
+PASS gemv_int4g128_b8   W size                     
+PASS gemv_int4g128_b8   decode plain==repack       
+PASS gemv_int4g128_b8   repack(plain)==file        
+PASS gemv_int4g128_b8   plain roundtrip            
+PASS gemv_int4g128_b8   W_mma16 present+size       
+PASS gemv_int4g128_b8   decode mma16==plain        duplicates=0
+PASS gemv_int4g128_b8   Wdec bit-exact             
+PASS gemv_int4g128_b8   y_ref bit-exact            
+PASS gemv_int4g128_b8   y_ref.f16                  
+PASS gemv_int4g128_b8   packer reproduces          
+PASS gemv_int4g128_b8   zp in 0..15, s>0           
+PASS gemv_int4g32_b1    sha256                     
+PASS gemv_int4g32_b1    sizes                      
+PASS gemv_int4g32_b1    W size                     
+PASS gemv_int4g32_b1    decode plain==repack       
+PASS gemv_int4g32_b1    repack(plain)==file        
+PASS gemv_int4g32_b1    plain roundtrip            
+PASS gemv_int4g32_b1    W_mma16 present+size       
+PASS gemv_int4g32_b1    decode mma16==plain        duplicates=0
+PASS gemv_int4g32_b1    Wdec bit-exact             
+PASS gemv_int4g32_b1    y_ref bit-exact            
+PASS gemv_int4g32_b1    y_ref.f16                  
+PASS gemv_int4g32_b1    packer reproduces          
+PASS gemv_int4g32_b1    zp in 0..15, s>0           
+PASS gemv_int4g32_b8    sha256                     
+PASS gemv_int4g32_b8    sizes                      
+PASS gemv_int4g32_b8    W size                     
+PASS gemv_int4g32_b8    decode plain==repack       
+PASS gemv_int4g32_b8    repack(plain)==file        
+PASS gemv_int4g32_b8    plain roundtrip            
+PASS gemv_int4g32_b8    W_mma16 present+size       
+PASS gemv_int4g32_b8    decode mma16==plain        duplicates=0
+PASS gemv_int4g32_b8    Wdec bit-exact             
+PASS gemv_int4g32_b8    y_ref bit-exact            
+PASS gemv_int4g32_b8    y_ref.f16                  
+PASS gemv_int4g32_b8    packer reproduces          
+PASS gemv_int4g32_b8    zp in 0..15, s>0           
+PASS gemv_mxfp4_b1      sha256                     
+PASS gemv_mxfp4_b1      sizes                      
+PASS gemv_mxfp4_b1      W size                     
+PASS gemv_mxfp4_b1      decode plain==repack       
+PASS gemv_mxfp4_b1      repack(plain)==file        
+PASS gemv_mxfp4_b1      plain roundtrip            
+PASS gemv_mxfp4_b1      W_mma16 present+size       
+PASS gemv_mxfp4_b1      decode mma16==plain        duplicates=0
+PASS gemv_mxfp4_b1      Wdec bit-exact             
+PASS gemv_mxfp4_b1      y_ref bit-exact            
+PASS gemv_mxfp4_b1      y_ref.f16                  
+PASS gemv_mxfp4_b1      packer reproduces          
+PASS gemv_mxfp4_b1      scales in 1..254           
+PASS gemv_mxfp4_b1      no -0 code                 
+PASS gemv_mxfp4_b8      sha256                     
+PASS gemv_mxfp4_b8      sizes                      
+PASS gemv_mxfp4_b8      W size                     
+PASS gemv_mxfp4_b8      decode plain==repack       
+PASS gemv_mxfp4_b8      repack(plain)==file        
+PASS gemv_mxfp4_b8      plain roundtrip            
+PASS gemv_mxfp4_b8      W_mma16 present+size       
+PASS gemv_mxfp4_b8      decode mma16==plain        duplicates=0
+PASS gemv_mxfp4_b8      Wdec bit-exact             
+PASS gemv_mxfp4_b8      y_ref bit-exact            
+PASS gemv_mxfp4_b8      y_ref.f16                  
+PASS gemv_mxfp4_b8      packer reproduces          
+PASS gemv_mxfp4_b8      scales in 1..254           
+PASS gemv_mxfp4_b8      no -0 code                 
+PASS gemv_mxint4_b1     sha256                     
+PASS gemv_mxint4_b1     sizes                      
+PASS gemv_mxint4_b1     W size                     
+PASS gemv_mxint4_b1     decode plain==repack       
+PASS gemv_mxint4_b1     repack(plain)==file        
+PASS gemv_mxint4_b1     plain roundtrip            
+PASS gemv_mxint4_b1     W_mma16 present+size       
+PASS gemv_mxint4_b1     decode mma16==plain        duplicates=0
+PASS gemv_mxint4_b1     Wdec bit-exact             
+PASS gemv_mxint4_b1     y_ref bit-exact            
+PASS gemv_mxint4_b1     y_ref.f16                  
+PASS gemv_mxint4_b1     packer reproduces          
+PASS gemv_mxint4_b1     scales in 1..254           
+PASS gemv_mxint4_b8     sha256                     
+PASS gemv_mxint4_b8     sizes                      
+PASS gemv_mxint4_b8     W size                     
+PASS gemv_mxint4_b8     decode plain==repack       
+PASS gemv_mxint4_b8     repack(plain)==file        
+PASS gemv_mxint4_b8     plain roundtrip            
+PASS gemv_mxint4_b8     W_mma16 present+size       
+PASS gemv_mxint4_b8     decode mma16==plain        duplicates=0
+PASS gemv_mxint4_b8     Wdec bit-exact             
+PASS gemv_mxint4_b8     y_ref bit-exact            
+PASS gemv_mxint4_b8     y_ref.f16                  
+PASS gemv_mxint4_b8     packer reproduces          
+PASS gemv_mxint4_b8     scales in 1..254           
+PASS quant_int4g128     sha256                     
+PASS quant_int4g128     sizes                      
+PASS quant_int4g128     W size                     
+PASS quant_int4g128     decode plain==repack       
+PASS quant_int4g128     repack(plain)==file        
+PASS quant_int4g128     plain roundtrip            
+PASS quant_int4g128     W_mma16 present+size       
+PASS quant_int4g128     decode mma16==plain        duplicates=0
+PASS quant_int4g128     Wdec bit-exact             
+PASS quant_int4g128     y_ref bit-exact            
+PASS quant_int4g128     y_ref.f16                  
+PASS quant_int4g128     packer reproduces          
+PASS quant_int4g128     zp in 0..15, s>0           
+PASS quant_int4g32      sha256                     
+PASS quant_int4g32      sizes                      
+PASS quant_int4g32      W size                     
+PASS quant_int4g32      decode plain==repack       
+PASS quant_int4g32      repack(plain)==file        
+PASS quant_int4g32      plain roundtrip            
+PASS quant_int4g32      W_mma16 present+size       
+PASS quant_int4g32      decode mma16==plain        duplicates=0
+PASS quant_int4g32      Wdec bit-exact             
+PASS quant_int4g32      y_ref bit-exact            
+PASS quant_int4g32      y_ref.f16                  
+PASS quant_int4g32      packer reproduces          
+PASS quant_int4g32      zp in 0..15, s>0           
+PASS quant_mxfp4        sha256                     
+PASS quant_mxfp4        sizes                      
+PASS quant_mxfp4        W size                     
+PASS quant_mxfp4        decode plain==repack       
+PASS quant_mxfp4        repack(plain)==file        
+PASS quant_mxfp4        plain roundtrip            
+PASS quant_mxfp4        W_mma16 present+size       
+PASS quant_mxfp4        decode mma16==plain        duplicates=0
+PASS quant_mxfp4        Wdec bit-exact             
+PASS quant_mxfp4        y_ref bit-exact            
+PASS quant_mxfp4        y_ref.f16                  
+PASS quant_mxfp4        packer reproduces          
+PASS quant_mxfp4        scales in 1..254           
+PASS quant_mxfp4        no -0 code                 
+PASS quant_mxint4       sha256                     
+PASS quant_mxint4       sizes                      
+PASS quant_mxint4       W size                     
+PASS quant_mxint4       decode plain==repack       
+PASS quant_mxint4       repack(plain)==file        
+PASS quant_mxint4       plain roundtrip            
+PASS quant_mxint4       W_mma16 present+size       
+PASS quant_mxint4       decode mma16==plain        duplicates=0
+PASS quant_mxint4       Wdec bit-exact             
+PASS quant_mxint4       y_ref bit-exact            
+PASS quant_mxint4       y_ref.f16                  
+PASS quant_mxint4       packer reproduces          
+PASS quant_mxint4       scales in 1..254           
+cases=20 failures=0

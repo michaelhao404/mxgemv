@@ -1,0 +1,8 @@
+L0: 21/21 PASS
+L1a bitop: checked=32768 mismatches=0
+L1a prmt: checked=32768 mismatches=0
+L1a smemlut: checked=32768 mismatches=0
+L1a magic_mxint4_xor1032: checked=32768 mismatches=0
+L1a magic_int4g32: checked=32768 mismatches=0
+L1a magic_int4g128: checked=32768 mismatches=0
+L1a mismatches=0  L1b failing rows=0  L1c failing rows=0

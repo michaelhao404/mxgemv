@@ -1,0 +1,25 @@
+{
+ "B": 1,
+ "K": 256,
+ "N": 8,
+ "case": "quant_int4g32",
+ "files": {
+  "W_mma16.u8": "12d20bd1eff8b54cd80ea58ac570bfd9ef50d9fada4316a20fa721cd3414ec4e",
+  "W_plain.u8": "63e6cf9294e80eeef5d5b74fab405f44f51d5f7acadae136827a46df947bf8d1",
+  "W_repacked.u8": "47ec4a498f3bc44fe0c16a55d99695b71884d34e1b6fa98378c2f55a8cc2630d",
+  "Wdec.f64": "1e2e17ebf27868be1a3aab1f36e7d9cc52ad8e8911828e7ed1593d3e07c73d3b",
+  "Wf.f32": "2702e0b11f101ae630ccc8c5d24a9d77b4c48c198a591ec416f97d0d74167ea5",
+  "scales.f16": "0cb7b82cabe2a1bcc885b1ccfa68283556372f42472d97bcb955f4a7b0efba04",
+  "x.f16": "66e534ac3ebd3addad3f3982a4f6b6791fab21cef848a4c4f1f9a698b3c3c303",
+  "y_ref.f16": "18a6d7d06a1ddf0daed874f444fa3e1cea67c013b9cfc36ca0f16c25f8255fcd",
+  "y_ref.f64": "17d4f274cb4b50e1c0dcd5889bdb4d9877bae1490ed1f0c41592ffcc4a5acf43",
+  "zeros.u8": "811b6f3dd22eb5e67581383fc9d230fb572372209aaeb1e1df140585b0337e3c"
+ },
+ "format": "int4g32",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "packer contract. rows: 0 normal, 1 exact ties, 2 saturation/clamp, 3 all-zero unit/group, 4 tiny amax (MX: < 2^-124, se clamp; INT4: scale underflow -> 2^-24), 5 all-positive, 6 constant (+0.3 / -0.3 halves), 7 heavy-tailed",
+ "packer_contract": true,
+ "seed": 20261127011
+}

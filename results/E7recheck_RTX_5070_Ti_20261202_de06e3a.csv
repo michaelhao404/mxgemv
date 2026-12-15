@@ -1,0 +1,19 @@
+timestamp,commit,gpu_name,sm_count,kernel,fmt,decode_path,N,K,B,splitk,active_sms,block_size,rows_per_warp,l2_state,timing_mode,latency_us_median,latency_us_p10,latency_us_p90,gbps,pct_peak_theory,pct_peak_measured,max_rel_err,max_rel,gpu_idle_check
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,sentinel_cublas_fp16_start,fp16,,4096,4096,1,,,,,cold,event,51.072,51.072,51.072,657.323,73.36,88.20,,,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,16,cold,event,47.104,45.184,48.416,663.826,74.08,89.07,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,16,warm,graph,18.091,18.037,18.410,1728.402,192.89,231.92,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,32,cold,event,49.152,48.928,51.168,636.167,71.00,85.36,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,32,warm,graph,23.064,23.019,23.372,1355.762,151.30,181.92,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,64,cold,event,47.104,46.912,48.896,663.826,74.08,89.07,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,128,64,warm,graph,28.678,28.638,29.006,1090.352,121.68,146.30,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,16,cold,event,47.168,47.040,49.216,662.925,73.98,88.95,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,16,warm,graph,20.402,20.309,20.451,1532.619,171.04,205.65,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,32,cold,event,51.168,49.120,51.424,611.102,68.20,82.00,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,32,warm,graph,28.571,28.521,28.840,1094.431,122.14,146.85,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,64,cold,event,53.024,51.136,53.408,589.712,65.81,79.13,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,256,64,warm,graph,30.992,30.932,33.308,1008.923,112.59,135.38,2.647e-04,4.796e-04,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,512,16,cold,event,49.152,48.832,50.976,636.167,71.00,85.36,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,512,16,warm,graph,27.002,26.859,27.231,1158.024,129.23,155.38,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,512,32,cold,event,49.280,49.088,51.232,634.514,70.81,85.14,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,gemv_mxint4_v4_mma,mxint4,mma,14336,4096,2,,,512,32,warm,graph,25.055,25.005,25.359,1247.991,139.27,167.45,2.647e-04,1.381e-03,pass/pass
+2026-12-02T02:13:59+08:00,de06e3a,NVIDIA GeForce RTX 5070 Ti,70,sentinel_cublas_fp16_end,fp16,,4096,4096,1,,,,,cold,event,51.104,51.104,51.104,656.912,73.31,88.14,,,pass/pass

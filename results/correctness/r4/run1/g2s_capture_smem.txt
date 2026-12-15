@@ -1,0 +1,12 @@
+# G2-S 2026-11-28 02:31:04 Asia/Taipei: first-ever call of a SMEM instantiation (N=64,K=4096,B=8, dyn smem 65536 B) inside Global-mode capture;
+# graph launch vs direct launch must be bit-identical. gen_problem(uniform, normal x, seed 20261128510). defaults label PRE
+kernel,R,BD,XS,dyn_smem,capture,instantiate,launch,direct,bit_identical,pass
+gemv_mxfp4_v3_bitopx4acc32,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v3_magicx4acc32,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v3_magicx4acc32,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v3_magicx4acc32,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxfp4_v3_bitopx4,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_mxint4_v3_magicx4,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g32_v3_magicx4,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+gemv_int4g128_v3_magicx4,1,128,SMEM,65536,cudaSuccess,cudaSuccess,cudaSuccess,cudaSuccess,1,1
+# G2-S total=8 failures=0 -> PASS

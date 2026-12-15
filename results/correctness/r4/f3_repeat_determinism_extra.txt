@@ -1,0 +1,12 @@
+gemv_mxfp4_v2_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v3_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v1_lut B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_int4g128_v3_magicx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v2_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v3_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v1_lut B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_int4g128_v3_magicx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v2_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v3_bitopx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_mxfp4_v1_lut B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0
+gemv_int4g128_v3_magicx4acc32 B=1 reps=5000 differing_reps=0 first=-1 differing_outputs_total=0

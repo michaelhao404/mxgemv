@@ -1,0 +1,5 @@
+run_tests: tolerance constants from /work/tests/tolerance.json (rel_out=0.000976562 abs_floor=5.96046e-08 c_blk=20 u16=0.000488281 u32=5.96046e-08)
+run_tests (host): 833 checks passed, 0 failed
+run_tests (device): 16 implementations: splitk_atomic_mxfp4 splitk_2kernel_mxfp4 splitk_counter_mxfp4 persistent_mxfp4 splitk_atomic_mxint4 splitk_2kernel_mxint4 splitk_counter_mxint4 persistent_mxint4 splitk_atomic_int4g32 splitk_2kernel_int4g32 splitk_counter_int4g32 persistent_int4g32 splitk_atomic_int4g128 splitk_2kernel_int4g128 splitk_counter_int4g128 persistent_int4g128
+FAIL: registered member-A kernels: 0, expected 48 (a src/gemv_*.cu file is missing from CMakeLists.txt, or A added kernels: update tests/test_b/expected_a_kernels.txt with A)
+run_tests (device, MXB_ONLY=splitk_,persistent_): 6989 checks passed, 1 NEW failures, 0 known failures

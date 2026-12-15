@@ -1,0 +1,1 @@
+-std=c++17 -O3 -lineinfo -gencode arch=compute_120,code=sm_120 -Xptxas -v -ftz=false -prec-div=true -prec-sqrt=true -fmad=true

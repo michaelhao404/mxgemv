@@ -1,0 +1,11 @@
+gemv_list_kernels -> 8 entries
+name,fmt,layout,version,variant,fp32_accum,find_ok
+gemv_mxfp4_v0_lut,0,0,0,lut,1,1
+gemv_mxint4_v0_shift,1,0,0,shift,1,1
+gemv_int4g32_v0_shift,2,0,0,shift,1,1
+gemv_int4g128_v0_shift,3,0,0,shift,1,1
+gemv_mxfp4_v1_lut,0,0,1,lut,1,1
+gemv_mxint4_v1_shift,1,0,1,shift,1,1
+gemv_int4g32_v1_shift,2,0,1,shift,1,1
+gemv_int4g128_v1_shift,3,0,1,shift,1,1
+gemv_find_kernel("nonexistent") = (nil)

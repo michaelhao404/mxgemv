@@ -1,0 +1,98 @@
+v4_tc_spec (NON-GATING): GPU NVIDIA GeForce RTX 5070 Ti (sm_120), driver API 13030, runtime 13020
+
+1. Model sweep: 288 models x 7 sets x 262144 single-mma tests (mismatch = GPU D != model, bitwise up to +-0):
+   sets: random(nonzero D 262144) wide_exp(nonzero D 262144) near_grid(nonzero D 262144) C_dominant(nonzero D 262144) carry(nonzero D 262144) cancel(nonzero D 262142) mixed_sign_grid(nonzero D 262144)
+   F=25 ref=denorm trunc=rz blk=16 C=in final=rz                total mismatches        0 : 0 0 0 0 0 0 0
+   F=25 ref=norm trunc=rz blk=16 C=in final=rz                  total mismatches   189431 : 13760 46370 21680 5178 7603 73060 21780
+   F=26 ref=norm trunc=rz blk=16 C=in final=rz                  total mismatches   206109 : 26786 25764 12131 48264 4938 76102 12124
+   F=26 ref=denorm trunc=rz blk=16 C=in final=rz                total mismatches   326955 : 32926 51022 21974 51114 8404 139615 21900
+   F=25 ref=denorm trunc=rz blk=16 C=sep final=rz               total mismatches   372863 : 42938 41470 31358 77290 26433 122200 31174
+   F=27 ref=norm trunc=rz blk=16 C=in final=rz                  total mismatches   385996 : 39563 58100 26317 64447 10043 161288 26238
+   F=27 ref=denorm trunc=rz blk=16 C=in final=rz                total mismatches   422556 : 41154 65590 29746 65187 11112 180017 29750
+   F=26 ref=norm trunc=rz blk=16 C=sep final=rz                 total mismatches   457672 : 55036 58939 41197 78806 27393 155416 40885
+   F=25 ref=norm trunc=rz blk=16 C=sep final=rz                 total mismatches   481856 : 52030 73941 45427 76323 32343 156570 45222
+   F=25 ref=denorm trunc=rz blk=8 C=in final=rz                 total mismatches   490156 : 84753 88418 47930 88575 58540 73845 48095
+   F=27 ref=denorm trunc=floor blk=16 C=in final=rz             total mismatches   490261 : 43771 85452 36874 84376 13936 188934 36918
+   F=27 ref=norm trunc=floor blk=16 C=in final=rz               total mismatches   510196 : 43646 101794 40682 85653 15717 182055 40649
+   one-feature neighbours of the best model:
+   best                               F=25 ref=denorm trunc=rz blk=16 C=in final=rz                mismatches 0 of 1835008
+   F - 1                              F=24 ref=denorm trunc=rz blk=16 C=in final=rz                mismatches 528073 of 1835008
+   F + 1                              F=26 ref=denorm trunc=rz blk=16 C=in final=rz                mismatches 326955 of 1835008
+   ref flipped (= earlier model if norm) F=25 ref=norm trunc=rz blk=16 C=in final=rz                  mismatches 189431 of 1835008
+   trunc flipped                      F=25 ref=denorm trunc=floor blk=16 C=in final=rz             mismatches 800773 of 1835008
+   blk 8                              F=25 ref=denorm trunc=rz blk=8 C=in final=rz                 mismatches 490156 of 1835008
+   blk 4                              F=25 ref=denorm trunc=rz blk=4 C=in final=rz                 mismatches 918784 of 1835008
+   C flipped                          F=25 ref=denorm trunc=rz blk=16 C=sep final=rz               mismatches 372863 of 1835008
+   final flipped                      F=25 ref=denorm trunc=rz blk=16 C=in final=rne               mismatches 602677 of 1835008
+
+   confirmation, 4194304 tests per set (new seeds):
+   F=25 ref=denorm trunc=rz blk=16 C=in final=rz                per set: 0 0 0 0 0 0 0  total 0 of 29360128
+   F=25 ref=norm trunc=rz blk=16 C=in final=rz                  per set: 220365 740807 346182 82239 121318 1168493 345708  total 3025112 of 29360128
+
+Directed probes (g = 2^-15 = grid of emax = 10 at F = 25):
+  F: 1024 + 2^-15 + 2^-15 + 2^-15 + 2^-15 (4 x g25)    gpu 1024.00012207 (44800001) | exact 1024.00012207 | best model 1024.00012207 MATCH
+      expect: F>=25: 1024+2^-13; F=24: 1024 (2^-15 < grid 2^-14 dropped); F=26 same as 25
+  F: 1024 + 8 x 2^-16 (half g25)                       gpu 1024 (44800000) | exact 1024.00012207 | best model 1024 MATCH
+      expect: F=25: 1024 (each dropped); F>=26: 1024+2^-13
+  ref: 48*48 (=2304, label 10) + 4 x 2^-15             gpu 2304 (45100000) | exact 2304.00012207 | best model 2304 MATCH
+      expect: denorm F=25: 2304+2^-13 ; norm F=25 (grid 2^-14): 2304 + 0 -> 2304
+  trunc: 1024 - 1.5*2^-15 + 5*2^-15                    gpu 1024.00012207 (44800001) | exact 1024.00010681 | best model 1024.00012207 MATCH
+      expect: rz: 1024+2^-13 ; floor: 1024
+  C: C=1024, 8 x 0.75*2^-15                            gpu 1024 (44800000) | exact 1024.00018311 | best model 1024 MATCH
+      expect: C in: 1024 ; C sep: 1024+2^-13
+  blk: k0..7 = 0.75*2^-15 each, k8 = 1024              gpu 1024 (44800000) | exact 1024.00018311 | best model 1024 MATCH
+      expect: blk16: 1024 ; blk8: 1024+2^-13
+  blk: k8..15 = 0.75*2^-15 each, k0 = 1024             gpu 1024 (44800000) | exact 1024.00018311 | best model 1024 MATCH
+      expect: blk16 and blk8: 1024
+  blk: k0..3 = 0.5*2^-15 each, k4 = 1024, k5 = 2*2^-15 gpu 1024 (44800000) | exact 1024.00012207 | best model 1024 MATCH
+      expect: blk16/8: 1024 ; blk4: (2g exact in step 1) 1024+2^-13
+  final: 1024 + 3 x 2^-15 (0.75 ulp)                   gpu 1024 (44800000) | exact 1024.00009155 | best model 1024 MATCH
+      expect: final rz: 1024 ; rne: 1024+2^-13
+  final: 1024 - 2^-15 (tie below)                      gpu 1023.99993896 (447fffff) | exact 1023.99996948 | best model 1023.99993896 MATCH
+      expect: rz: 1024-2^-14 (0x447fffff) ; rne: 1024
+
+2. V4 unit sequence (two chained mma, zero C first), 4194304 groups per class, values: E2M1 / int4 / q-zp x FP16:
+   random                       best model: mma0 mismatches 0, mma1 (chained) mismatches 0 | earlier model (norm) unit mismatches 542 | GPU max r 1.791
+   big+near-grid (mixed sign)   best model: mma0 mismatches 0, mma1 (chained) mismatches 0 | earlier model (norm) unit mismatches 285384 | GPU max r 8.871
+   big in mma1 only             best model: mma0 mismatches 0, mma1 (chained) mismatches 0 | earlier model (norm) unit mismatches 290794 | GPU max r 5.797
+   heavy tail                   best model: mma0 mismatches 0, mma1 (chained) mismatches 0 | earlier model (norm) unit mismatches 86409 | GPU max r 5.087
+
+3. Sup of |err|/(u32*S_unit) under the best model (analytic sup with F = 25, blk 16, C in: 18.5, strict):
+  local search: 512 restarts x 40000 iterations, best r = 18.4940 u32*S_unit (0.9247 of c_blk = 20)
+  best found on the GPU: r = 18.4940 (model 18.4940, mma0 match, mma1 match), S = 16384.033685564995
+    e= 0 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e= 1 w=11    x=0x085d (0.0001331567764) w*x=0.0014647245407104492
+    e= 2 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e= 3 w=-5    x=0x8a66 (-0.0001952648163) w*x=0.00097632408142089844
+    e= 4 w=11    x=0x085d (0.0001331567764) w*x=0.0014647245407104492
+    e= 5 w=5     x=0x0a66 (0.0001952648163) w*x=0.00097632408142089844
+    e= 6 w=-13   x=0x8276 (-3.755092621e-05) w*x=0.00048816204071044922
+    e= 7 w=-3    x=0x8955 (-0.0001627206802) w*x=0.00048816204071044922
+    e= 8 w=5     x=0x0a66 (0.0001952648163) w*x=0.00097632408142089844
+    e= 9 w=-1    x=0xf400 (-16384) w*x=16384
+    e=10 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e=11 w=3     x=0x0955 (0.0001627206802) w*x=0.00048816204071044922
+    e=12 w=3     x=0x0d55 (0.0003254413605) w*x=0.00097632408142089844
+    e=13 w=13    x=0x04ec (7.510185242e-05) w*x=0.00097632408142089844
+    e=14 w=-3    x=0x8955 (-0.0001627206802) w*x=0.00048816204071044922
+    e=15 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e=16 w=11    x=0x085d (0.0001331567764) w*x=0.0014647245407104492
+    e=17 w=-14   x=0x8492 (-6.973743439e-05) w*x=0.00097632408142089844
+    e=18 w=-9    x=0x838e (-5.424022675e-05) w*x=0.00048816204071044922
+    e=19 w=13    x=0x0276 (3.755092621e-05) w*x=0.00048816204071044922
+    e=20 w=11    x=0x085d (0.0001331567764) w*x=0.0014647245407104492
+    e=21 w=7     x=0x0c92 (0.0002789497375) w*x=0.0019526481628417969
+    e=22 w=-3    x=0x8d55 (-0.0003254413605) w*x=0.00097632408142089844
+    e=23 w=-3    x=0x8d55 (-0.0003254413605) w*x=0.00097632408142089844
+    e=24 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e=25 w=5     x=0x0a66 (0.0001952648163) w*x=0.00097632408142089844
+    e=26 w=13    x=0x08ec (0.0001502037048) w*x=0.0019526481628417969
+    e=27 w=-9    x=0x838e (-5.424022675e-05) w*x=0.00048816204071044922
+    e=28 w=-11   x=0x885d (-0.0001331567764) w*x=0.0014647245407104492
+    e=29 w=6     x=0x0555 (8.136034012e-05) w*x=0.00048816204071044922
+    e=30 w=-5    x=0x8e66 (-0.0003905296326) w*x=0.0019526481628417969
+    e=31 w=-6    x=0x8555 (-8.136034012e-05) w*x=0.00048816204071044922
+
+4. Hypothetical: same unit under the published A100/L40S/RTX 4090 model F=24 ref=denorm trunc=rz blk=8 C=in final=rz
+   (analytic sup: 4 chained steps, (7+1) + 3 x (8+1) = 35 u32*S, see V4_TC_SPEC_NOTES.md), host search only:
+  local search: 128 restarts x 40000 iterations, best r = 34.9904 u32*S_unit (1.7495 of c_blk = 20)

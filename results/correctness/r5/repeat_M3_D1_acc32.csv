@@ -1,0 +1,27 @@
+# test_repeat 2026-11-28 03:40:31 Asia/Taipei mode=M3 reps=5000 specs=24; seed 20261128500; tolerance hash=26b6cdf9c108a303369749dce7eb60f3cad0c41d; device NVIDIA GeForce RTX 5090
+mode,entry,N,K,B,R,BD,XS,grid,reps,y0_tol_pass,events,unwritten_outputs,first_event_rep,errors
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,1,1,128,REG,16,5000,1,0,0,-1,none
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,1,4,128,REG,4,5000,1,0,0,-1,none
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,1,8,128,REG,2,5000,1,0,0,-1,none
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,8,1,128,SMEM,16,5000,1,0,0,-1,none
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,8,4,128,SMEM,4,5000,1,0,0,-1,none
+M3,gemv_mxfp4_v3_bitopx4acc32,64,1024,8,8,128,SMEM,2,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,1,1,128,REG,16,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,1,4,128,REG,4,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,1,8,128,REG,2,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,8,1,128,SMEM,16,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,8,4,128,SMEM,4,5000,1,0,0,-1,none
+M3,gemv_mxint4_v3_magicx4acc32,64,1024,8,8,128,SMEM,2,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,1,1,128,REG,16,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,1,4,128,REG,4,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,1,8,128,REG,2,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,8,1,128,SMEM,16,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,8,4,128,SMEM,4,5000,1,0,0,-1,none
+M3,gemv_int4g32_v3_magicx4acc32,64,1024,8,8,128,SMEM,2,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,1,1,128,REG,16,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,1,4,128,REG,4,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,1,8,128,REG,2,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,8,1,128,SMEM,16,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,8,4,128,SMEM,4,5000,1,0,0,-1,none
+M3,gemv_int4g128_v3_magicx4acc32,64,1024,8,8,128,SMEM,2,5000,1,0,0,-1,none
+# total launches=120000 events=0 unwritten=0 configs_with_error=0 y0_fail=0 skipped=0 spins=0 rate_ub95(0 events)=2.500e-05

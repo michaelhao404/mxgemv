@@ -1,0 +1,11 @@
+[2026-11-28 02:36:26 -> 2026-11-28 02:36:26 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/list_kernels -> exit 0
+[2026-11-28 02:36:26 -> 2026-11-28 02:36:26 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/ref_selfcheck -> exit 0
+[2026-11-28 02:36:26 -> 2026-11-28 02:36:27 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_decode results/correctness/r4 -> exit 0
+[2026-11-28 02:36:27 -> 2026-11-28 02:36:29 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_layout results/correctness/r4 -> exit 0
+[2026-11-28 02:36:29 -> 2026-11-28 02:36:30 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_golden results/correctness/r4 -> exit 1
+[2026-11-28 02:36:30 -> 2026-11-28 02:36:32 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_grid results/correctness/r4 -> exit 0
+[2026-11-28 02:36:32 -> 2026-11-28 02:36:33 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_g2s results/correctness/r4 -> exit 0
+[2026-11-28 02:36:33 -> 2026-11-28 02:36:34 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_args results/correctness/r4 -> exit 0
+[2026-11-28 02:36:34 -> 2026-11-28 02:36:57 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_random results/correctness/r4 -> exit 1
+[2026-11-28 02:37:45 -> 2026-11-28 02:37:46 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/v3_occupancy results/occupancy/r4/occupancy.csv -> exit 0
+[2026-11-28 03:03:39 -> 2026-11-28 03:18:16 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/v3_sweep results/dev/r4/v3_sweep.csv 0 gemv_mxfp4_v3_bitopx4acc32 gemv_mxint4_v3_magicx4acc32 gemv_int4g32_v3_magicx4acc32 gemv_int4g128_v3_magicx4acc32 gemv_mxfp4_v3_bitopx4 gemv_mxint4_v3_magicx4 gemv_int4g32_v3_magicx4 gemv_int4g128_v3_magicx4 gemv_mxfp4_v3_bitopx4acc32xl1 gemv_mxint4_v3_magicx4acc32xl1 gemv_int4g32_v3_magicx4acc32xl1 gemv_int4g128_v3_magicx4acc32xl1 gemv_mxfp4_v3_bitopx4xl1 gemv_mxint4_v3_magicx4xl1 gemv_int4g32_v3_magicx4xl1 gemv_int4g128_v3_magicx4xl1 gemv_mxfp4_v2_bitopx4acc32 gemv_mxint4_v2_magicx4acc32 gemv_int4g32_v2_magicx4acc32 gemv_int4g128_v2_magicx4acc32 gemv_mxfp4_v2_bitopx4 gemv_mxint4_v2_magicx4 gemv_int4g32_v2_magicx4:B1,2,4 gemv_int4g128_v2_magicx4 -> exit 0

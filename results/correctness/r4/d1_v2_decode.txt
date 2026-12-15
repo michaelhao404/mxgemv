@@ -1,0 +1,9 @@
+D1-V2 REPACKED device decode (2026-11-28 02:36:26 Asia/Taipei), seed=20261128300, rule: raw half2 bits equal (incl. -0 = 0x8000)
+inputs: 16 even codes x 16 odd codes x J=0..3 x 4 reps (other 6 nibbles random); INT4: x zp {0,1,7,8,15,255}; MXINT4: XOR 0x88888888 + 1032
+bitop: checked=4096 mismatches=0 -> PASS
+prmt: checked=4096 mismatches=0 -> PASS
+smemlut: checked=4096 mismatches=0 -> PASS
+magic_mxint4_xor1032: checked=4096 mismatches=0 -> PASS
+magic_int4g32: checked=24576 mismatches=0 -> PASS
+magic_int4g128: checked=24576 mismatches=0 -> PASS
+TOTAL mismatches=0

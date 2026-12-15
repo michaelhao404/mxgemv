@@ -1,0 +1,144 @@
+# Task 0 env record (member B), 2026-12-01T19:24:43+08:00, desktop (WSL2 + Docker container pp-dev); host name omitted (anonymity)
+## nvidia-smi
+Tue Dec  1 11:24:43 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.01              KMD Version: 610.88        CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 5070 Ti     On  |   00000000:01:00.0  On |                  N/A |
+|  0%   33C    P8             11W /  300W |    1250MiB /  16303MiB |      1%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+## nvidia-smi -q -d CLOCK
+
+==============NVSMI LOG==============
+
+Timestamp                                              : Tue Dec  1 11:24:43 2026
+Driver Version                                         : 610.88 [Deprecated; will be removed in CUDA 14.0. Use KMD Version instead]
+CUDA Version                                           : 13.3 [Deprecated; will be removed in CUDA 14.0. Use CUDA UMD Version instead]
+KMD Version                                            : 610.88
+CUDA UMD Version                                       : 13.3
+
+Attached GPUs                                          : 1
+GPU 00000000:01:00.0
+    Clocks
+        Graphics                                       : 292 MHz
+        SM                                             : 292 MHz
+        Memory                                         : 405 MHz
+        Video                                          : 675 MHz
+    Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Default Applications Clocks
+        Graphics                                       : Requested functionality has been deprecated
+        Memory                                         : Requested functionality has been deprecated
+    Deferred Clocks
+        Memory                                         : N/A
+    Max Clocks
+        Graphics                                       : 3090 MHz
+        SM                                             : 3090 MHz
+        Memory                                         : 14001 MHz
+        Video                                          : 3090 MHz
+    Max Customer Boost Clocks
+        Graphics                                       : N/A
+    SM Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Memory Clock Samples
+        Duration                                       : N/A
+        Number of Samples                              : N/A
+        Max                                            : N/A
+        Min                                            : N/A
+        Avg                                            : N/A
+    Clock Policy
+        Auto Boost                                     : N/A
+        Auto Boost Default                             : N/A
+
+## nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2026 NVIDIA Corporation
+Built on Thu_Mar_19_11:12:51_PM_PDT_2026
+Cuda compilation tools, release 13.2, V13.2.78
+Build cuda_13.2.r13.2/compiler.37668154_0
+## g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+## cmake --version
+cmake version 3.28.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+## devprops (tests/env/devprops.cu)
+visible_devices 1 runtime 13020 driver_api 13030
+== device 0
+name NVIDIA GeForce RTX 5070 Ti
+cc 12.0
+multiProcessorCount 70
+l2CacheSize 50331648
+persistingL2CacheMaxSize 31457280
+sharedMemPerMultiprocessor 102400
+sharedMemPerBlock 49152
+sharedMemPerBlockOptin 101376
+regsPerMultiprocessor 65536
+regsPerBlock 65536
+maxThreadsPerMultiProcessor 1536
+maxThreadsPerBlock 1024
+maxBlocksPerMultiProcessor 24
+warpSize 32
+memoryBusWidth 256
+totalGlobalMem 17094475776
+totalConstMem 65536
+pciBusID 1
+pciDeviceID 0
+cudaDevAttrMemoryClockRate                   14001000
+cudaDevAttrClockRate                         2452000
+cudaDevAttrGlobalMemoryBusWidth              256
+cudaDevAttrL2CacheSize                       50331648
+cudaDevAttrMultiProcessorCount               70
+cudaDevAttrMaxSharedMemoryPerBlockOptin      101376
+cudaDevAttrMaxRegistersPerMultiprocessor     65536
+cudaDevAttrMaxBlocksPerMultiprocessor        24
+cudaDevAttrMaxThreadsPerMultiProcessor       1536
+cudaDevAttrGlobalL1CacheSupported            1
+cudaDevAttrLocalL1CacheSupported             1
+cudaDevAttrMaxPersistingL2CacheSize          31457280
+cudaDevAttrComputeMode                       0
+cudaDevAttrEccEnabled                        0
+## CPU
+CPU(s):                                  16
+Model name:                              AMD Ryzen 7 7700 8-Core Processor
+Thread(s) per core:                      2
+Core(s) per socket:                      8
+## OS
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+WSL kernel (uname -r): 6.18.58.1-microsoft-standard-WSL2
+Windows 10.0.26200 (WSL reports Windows build 10.0.26200.8653); WSL package 3.0.5.0; WSLg 1.0.79
+## driver
+Windows display driver 32.0.16.1088 (= NVIDIA 610.88, KMD 610.88); nvidia-smi 610.57.01 (WSL userspace), CUDA UMD 13.3
+## docker
+Docker version 29.8.0, build 88096ef
+ Server Version: 29.8.0
+ Runtimes: io.containerd.runc.v2 nvidia runc
+## container image
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+Python 3.12.3
+Version 2026.1.1.0 (build 37634170) (public-release)
+## ncu
+chip list contains gb203 (RTX 5070 Ti = GB203); counters readable (no ERR_NVGPUCTRPERM); metric dram__bytes_op_read.sum works, dram__bytes_read.sum is n/a (use dram__bytes_op_read.sum)

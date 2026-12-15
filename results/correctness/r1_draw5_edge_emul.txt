@@ -1,0 +1,4 @@
+case: int4g32 N=28672 K=8192 B=8 draw=5 seed=20261128005 (outlier codes, x sigma 1e3), output b=4 n=15482, BD=128
+V0-order FP32 sum = -65519.9297  -> fp16 RNE bits 0xfbff
+V1-order FP32 sum = -65520.0078  -> fp16 RNE bits 0xfc00
+FP16 overflow threshold |v| >= 65520 rounds to inf; fp16(65519.99...) = 0x7bff (65504)

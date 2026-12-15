@@ -1,0 +1,10 @@
+third_party/
+build/
+build-cmake/
+__pycache__/
+.venv/
+*.ncu-rep
+.venv-baselines/
+build-*/
+*.zip
+scratch/

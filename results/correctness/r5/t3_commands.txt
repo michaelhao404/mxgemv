@@ -1,0 +1,13 @@
+[2026-11-28 03:39:56] START (timeout 600s) build/test_repeat M2 20000 results/correctness/r5/repeat_M2_D4.csv results/correctness/r5/repeat_M2_D4_events.txt @results/correctness/r5/spec_D4.txt
+[2026-11-28 03:40:01] END exit=0 wall_s=5
+[2026-11-28 03:40:01] START (timeout 595s) build/test_repeat M3 20000 results/correctness/r5/repeat_M3_D4.csv results/correctness/r5/repeat_M3_D4_events.txt @results/correctness/r5/spec_D4.txt
+[2026-11-28 03:40:06] END exit=0 wall_s=5
+[2026-11-28 03:40:06] START (timeout 590s) build/test_repeat M1 20000 results/correctness/r5/repeat_M1_D4.csv results/correctness/r5/repeat_M1_D4_events.txt @results/correctness/r5/spec_D4.txt
+[2026-11-28 03:40:15] END exit=0 wall_s=9
+[2026-11-28 03:40:15] START (timeout 581s) build/test_repeat M2 5000 results/correctness/r5/repeat_M2_D1_acc32.csv results/correctness/r5/repeat_M2_D1_acc32_events.txt @results/correctness/r5/spec_D1_acc32.txt
+[2026-11-28 03:40:31] END exit=0 wall_s=16
+[2026-11-28 03:40:31] START (timeout 565s) build/test_repeat M3 5000 results/correctness/r5/repeat_M3_D1_acc32.csv results/correctness/r5/repeat_M3_D1_acc32_events.txt @results/correctness/r5/spec_D1_acc32.txt
+[2026-11-28 03:41:09] END exit=0 wall_s=38
+[2026-11-28 03:41:09] START (timeout 527s) build/test_repeat M1 5000 results/correctness/r5/repeat_M1_D1_acc32.csv results/correctness/r5/repeat_M1_D1_acc32_events.txt @results/correctness/r5/spec_D1_acc32.txt
+[2026-11-28 03:42:31] END exit=0 wall_s=82
+T3 total wall 155 s

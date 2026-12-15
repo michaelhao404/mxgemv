@@ -1,0 +1,8 @@
+[2026-11-28 01:45:19 -> 2026-11-28 01:45:19 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/list_kernels -> exit 0
+[2026-11-28 01:45:19 -> 2026-11-28 01:45:19 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/ref_selfcheck -> exit 0
+[2026-11-28 01:45:19 -> 2026-11-28 01:45:20 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_decode results/correctness/r3 -> exit 0
+[2026-11-28 01:45:20 -> 2026-11-28 01:45:22 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_layout results/correctness/r3 -> exit 0
+[2026-11-28 01:45:22 -> 2026-11-28 01:45:22 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_golden results/correctness/r3 -> exit 1
+[2026-11-28 01:45:22 -> 2026-11-28 01:45:22 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_args results/correctness/r3 -> exit 0
+[2026-11-28 01:45:22 -> 2026-11-28 01:45:41 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_random results/correctness/r3 -> exit 1
+[2026-11-28 01:46:02 -> 2026-11-28 01:46:35 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/dev_timing results/dev/r3/dev_timing.csv 0 gemv_mxfp4_v0_lut gemv_mxint4_v0_shift gemv_int4g32_v0_shift gemv_int4g128_v0_shift gemv_mxfp4_v1_lut gemv_mxint4_v1_shift gemv_int4g32_v1_shift gemv_int4g128_v1_shift gemv_mxfp4_v1_lutlate gemv_mxint4_v1_shiftlate gemv_int4g32_v1_shiftlate gemv_int4g128_v1_shiftlate gemv_mxfp4_v2_bitop gemv_mxfp4_v2_prmt gemv_mxfp4_v2_smemlut gemv_mxint4_v2_magic gemv_int4g128_v2_magic gemv_mxfp4_v2_bitopx4 gemv_mxfp4_v2_prmtx4 gemv_mxfp4_v2_smemlutx4 gemv_mxint4_v2_magicx4 gemv_int4g128_v2_magicx4 gemv_mxfp4_v2_bitopx4acc32 gemv_mxint4_v2_magicx4acc32 gemv_int4g32_v2_magicx4acc32 gemv_int4g128_v2_magicx4acc32 -> exit 0

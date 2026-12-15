@@ -1,0 +1,30 @@
+# ref_selfcheck 2026-11-28 02:36:26 Asia/Taipei; rule: fp16(y_cpp)==y_ref.f16 (+-0 equal, NaN=NaN) and |y_cpp-y_ref.f64|<=2^-50*S
+PASS dec_exh_mxfp4      N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_mxint4     N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_int4g32    N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS dec_exh_int4g128   N=8 K=128 B=4 outputs=32 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_mxfp4        N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_mxint4       N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_int4g32      N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS exact_int4g128     N=8 K=256 B=2 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxfp4_b1      N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxfp4_b8      N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxint4_b1     N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_mxint4_b8     N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g32_b1    N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g32_b8    N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g128_b1   N=16 K=512 B=1 outputs=16 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS gemv_int4g128_b8   N=16 K=512 B=8 outputs=128 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_mxfp4        N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_mxint4       N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_int4g32      N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+PASS quant_int4g128     N=8 K=256 B=1 outputs=8 f16_mismatch=0 f64_bound_violations=0 max_err_over_2^-50S=0
+summary: 20/20 PASS
+# OVF-1 self-test (PLAN_3 sec. 1.4); e_acc(R1-F1) = 61.849215
+PASS OVF-1 R1-F1 y=-inf (0xfc00), e_acc from tolerance.json     y=0xfc00 ref=-65519.95585360378 e_acc=61.8492 -> accepted=1 expected=1 n_ovf_band=1
+PASS OVF-1 R1-F1 y=-65504 (0xfbff)                              y=0xfbff ref=-65519.95585360378 e_acc=61.8492 -> accepted=1 expected=1 n_ovf_band=0
+PASS OVF-1 R1-F1 y=-inf, e_acc/1000 (tight kernel)              y=0xfc00 ref=-65519.95585360378 e_acc=0.0618492 -> accepted=1 expected=1 n_ovf_band=1
+PASS OVF-1 mirror ref=65530 (fp16 inf), e_acc=20, y=65504       y=0x7bff ref=65530 e_acc=20 -> accepted=1 expected=1 n_ovf_band=1
+PASS OVF-1 mirror ref=65530 (fp16 inf), e_acc=5, y=65504        y=0x7bff ref=65530 e_acc=5 -> accepted=0 expected=0 n_ovf_band=0
+PASS OVF-1 sign: ref=-65519.96, y=+inf                          y=0x7c00 ref=-65519.95585360378 e_acc=61.8492 -> accepted=0 expected=0 n_ovf_band=0
+OVF-1 self-test: 6/6 PASS

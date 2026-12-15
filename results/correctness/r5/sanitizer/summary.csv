@@ -1,0 +1,11 @@
+# R5 T2 compute-sanitizer 2026.1.1 summary; parsed from <tool>_<test>.log and commands.txt (wall from 1-s timestamps; bc absent so raw_runs.csv has no wall)
+tool,test,exit,errors,warnings,wall_s
+memcheck,grid,0,0,n/a,11
+memcheck,args,0,0,n/a,6
+memcheck,g2s,0,0,n/a,1
+memcheck,repeat,0,0,n/a,2
+racecheck,grid,0,0,0,31
+racecheck,g2s,0,0,0,3
+synccheck,grid,0,0,n/a,7
+synccheck,repeat,0,0,n/a,2
+initcheck,grid,0,0,n/a,9

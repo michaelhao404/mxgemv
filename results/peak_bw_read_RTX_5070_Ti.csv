@@ -1,0 +1,4 @@
+timestamp,commit,gpu_name,sm_count,bytes_per_buffer,gpu_idle_check,gbps_read
+2026-12-02T02:13:10+08:00,6806d5d,"NVIDIA GeForce RTX 5070 Ti",70,536870912,pass,820.16
+2026-12-02T02:13:17+08:00,6806d5d,"NVIDIA GeForce RTX 5070 Ti",70,536870912,pass,821.73
+2026-12-02T02:13:24+08:00,6806d5d,"NVIDIA GeForce RTX 5070 Ti",70,536870912,pass,820.64

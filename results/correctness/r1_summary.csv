@@ -1,0 +1,10 @@
+# R1 summary per kernel (maxima over draws; metrics over finite-reference outputs), tolerance hash=26b6cdf9c108a303369749dce7eb60f3cad0c41d
+kernel,draws,draws_pass,max_max_abs,max_max_rel,max_rel_l2,max_bound_ratio,outputs_fp16_overflow_ref
+gemv_mxfp4_v0_lut,100,100,2.086379e+01,1.180791e+00,3.370134e-04,4.957673e-01,568632
+gemv_mxint4_v0_shift,100,100,2.230444e+01,4.921875e-01,3.616602e-04,4.916586e-01,582672
+gemv_int4g32_v0_shift,100,100,1.617372e+01,4.957924e-01,5.466696e-04,4.955664e-01,265877
+gemv_int4g128_v0_shift,100,100,1.613736e+01,4.996185e-01,4.582544e-04,4.983874e-01,301909
+gemv_mxfp4_v1_lut,100,100,1.615941e+01,4.804688e-01,3.370134e-04,4.957673e-01,568632
+gemv_mxint4_v1_shift,100,100,1.625169e+01,4.921875e-01,3.616602e-04,4.916586e-01,582672
+gemv_int4g32_v1_shift,100,99,inf,4.957924e-01,5.466696e-04,inf,265877
+gemv_int4g128_v1_shift,100,100,1.617090e+01,4.996185e-01,4.582544e-04,4.983874e-01,301909

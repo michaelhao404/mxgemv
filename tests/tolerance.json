@@ -1,0 +1,21 @@
+{
+ "status": "PROPOSAL (R0, PLAN_0 T4); to be agreed with B via the owner; fixed before tuning (ground rule 6)",
+ "reference": "FP64 dequantize + exact sum (PACKING.md sec. 7); later B's FP32 reference after cross-check",
+ "rule": "|y - y_ref| <= rel_out * |y_ref| + abs_floor + c_blk * u_acc * S + c_k * u32 * S",
+ "definitions": {
+  "S": "sum_k |w(n,k) * x(b,k)| in FP64, per output element",
+  "u16": 0.00048828125,
+  "u32": 5.960464477539063e-08,
+  "u_acc": "u16 for FP16 in-block accumulation, u32 for FP32 in-block accumulation",
+  "c_k": "K/32 + 16 (cross-block FP32 sum + shuffle tree)"
+ },
+ "rel_out": 0.0009765625,
+ "abs_floor": 5.960464477539063e-08,
+ "c_blk": 20,
+ "justification": "rel_out = 2^-10 covers FP16 output rounding (half-ulp 2^-11) with margin; abs_floor = 2^-24 is the FP16 subnormal spacing; c_blk = 20 >= 16 chained HFMA2 + pair combine + conversion (gamma_n bound); c_k covers the FP32 cross-block sum. Worst-case summation bound, therefore not tunable.",
+ "additional_gates": [
+  "D2: bit-exact y on tests/golden/exact_* and dec_exh_* (see tests/TEST_PLAN.md)",
+  "FP32-accum variants must pass adversarial-large draws; FP16-accum variants: outcome recorded and reported as a limitation"
+ ],
+ "report_alongside": ["max_abs", "max_rel", "rel_l2"]
+}

@@ -1,0 +1,3 @@
+R1 Executor GPU selection (2026-11-28 01:01:16 Asia/Taipei)
+GPU 0: 0 % util, 20 MiB used; GPU 1: 5 % util, 10288 MiB used (from nvidia-smi_before.txt)
+selected: CUDA_VISIBLE_DEVICES=0 (least loaded by util and memory)

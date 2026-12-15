@@ -1,0 +1,13 @@
+diff --git a/setup.py b/setup.py
+index cc46f69..0ec88d7 100644
+--- a/setup.py
++++ b/setup.py
+@@ -21,7 +21,7 @@ MAIN_CUDA_VERSION = "12.1"
+ 
+ DISTRIBUTION_NAME = "flute-kernel"
+ LIBRARY_NAME = "flute"
+-CUTLASS_PATH = "/workspace/cutlass/"
++CUTLASS_PATH = "/work/third_party/cutlass/"
+ 
+ 
+ # References:

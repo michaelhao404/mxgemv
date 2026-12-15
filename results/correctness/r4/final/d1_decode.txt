@@ -1,0 +1,7 @@
+D1 exhaustive device decode (2026-11-28 03:19:10 Asia/Taipei), seed=20261128100, rule: bitwise FP32 match, NaN=any NaN
+(a) elem, word positions m=0..7 (4 formats x 16 codes x 8 m x 4 reps): checked=2048 mismatches=0
+(a) elem, byte nibbles 0/1 (4 formats x 16 codes x 2 x 4 reps): checked=512 mismatches=0
+(b) e8m0_to_f32, 256 bytes: checked=256 mismatches=0
+(c) MX weight, 256 scales x 16 codes x 2 formats: checked=8192 mismatches=0
+(d) INT4 weight, 16 q x 6 zp x 5 scales x 2 formats: checked=960 mismatches=0
+TOTAL checked=11968 mismatches=0 -> PASS

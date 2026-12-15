@@ -1,0 +1,10 @@
+[2026-11-28 03:19:09 -> 2026-11-28 03:19:09 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/list_kernels -> exit 0
+[2026-11-28 03:19:09 -> 2026-11-28 03:19:10 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/ref_selfcheck -> exit 0
+[2026-11-28 03:19:10 -> 2026-11-28 03:19:10 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_decode results/correctness/r4/final -> exit 0
+[2026-11-28 03:19:10 -> 2026-11-28 03:19:13 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_layout results/correctness/r4/final -> exit 0
+[2026-11-28 03:19:13 -> 2026-11-28 03:19:14 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_golden results/correctness/r4/final -> exit 1
+[2026-11-28 03:19:14 -> 2026-11-28 03:19:16 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_grid results/correctness/r4/final -> exit 0
+[2026-11-28 03:19:16 -> 2026-11-28 03:19:17 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_g2s results/correctness/r4/final -> exit 0
+[2026-11-28 03:19:17 -> 2026-11-28 03:19:20 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_args results/correctness/r4/final -> exit 0
+[2026-11-28 03:19:20 -> 2026-11-28 03:19:44 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/test_random results/correctness/r4/final -> exit 1
+[2026-11-28 03:20:16 -> 2026-11-28 03:20:17 Asia/Taipei] CUDA_VISIBLE_DEVICES=0 ./build/v3_occupancy results/occupancy/r4/final/occupancy.csv -> exit 0

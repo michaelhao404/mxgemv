@@ -1,0 +1,15 @@
+# R5 T0 GPU selection (2026-11-28 03:34:55 Asia/Taipei)
+# 3 samples 10 s apart (gpu_selection_samples.txt):
+03:34:26
+0, 94 %, 1508 MiB
+1, 100 %, 12047 MiB
+03:34:36
+0, 93 %, 1510 MiB
+1, 98 %, 12047 MiB
+03:34:46
+0, 91 %, 1510 MiB
+1, 98 %, 12047 MiB
+chosen: GPU 0 (lower util and lower memory in all 3 samples)
+load class: BUSY (GPU 0 util 91-94 % >= 10 %; foreign memory ~1.5 GiB >= 1 GiB; no process listed by nvidia-smi = foreign processes not visible to this user)
+consequence (PLAN_5 T3/T4): BUSY caps apply (T3: set (1) restricted to 4 acc32 entries + (4), total T3 GPU wall <= 10 min; T4: M2+S and M0+S on (4) only, <= 3 min)
+CUDA_VISIBLE_DEVICES=0

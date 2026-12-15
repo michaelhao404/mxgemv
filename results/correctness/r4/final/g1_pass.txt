@@ -1,0 +1,16 @@
+gemv_int4g128_v3_magicx4 G1=1 points=180
+gemv_int4g128_v3_magicx4acc32 G1=1 points=180
+gemv_int4g128_v3_magicx4acc32xl1 G1=1 points=36
+gemv_int4g128_v3_magicx4xl1 G1=1 points=36
+gemv_int4g32_v3_magicx4 G1=1 points=180
+gemv_int4g32_v3_magicx4acc32 G1=1 points=180
+gemv_int4g32_v3_magicx4acc32xl1 G1=1 points=36
+gemv_int4g32_v3_magicx4xl1 G1=1 points=27
+gemv_mxfp4_v3_bitopx4 G1=1 points=171
+gemv_mxfp4_v3_bitopx4acc32 G1=1 points=180
+gemv_mxfp4_v3_bitopx4acc32xl1 G1=1 points=36
+gemv_mxfp4_v3_bitopx4xl1 G1=1 points=36
+gemv_mxint4_v3_magicx4 G1=1 points=180
+gemv_mxint4_v3_magicx4acc32 G1=1 points=180
+gemv_mxint4_v3_magicx4acc32xl1 G1=1 points=36
+gemv_mxint4_v3_magicx4xl1 G1=1 points=36

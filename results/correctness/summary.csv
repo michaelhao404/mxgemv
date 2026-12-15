@@ -1,0 +1,9 @@
+kernel,D1,D2,D3,A1,G2,R1,T4_sass_all_instantiations,sources
+gemv_mxfp4_v0_lut,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_mxint4_v0_shift,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_int4g32_v0_shift,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_int4g128_v0_shift,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_mxfp4_v1_lut,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_mxint4_v1_shift,1,1,1,1,1,1,0,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_int4g32_v1_shift,1,1,1,1,1,0,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt
+gemv_int4g128_v1_shift,1,1,1,1,1,1,1,d1_decode.txt;golden_pass.txt;args_graph_pass.txt;r1_summary.csv;../sass/sass_check.txt

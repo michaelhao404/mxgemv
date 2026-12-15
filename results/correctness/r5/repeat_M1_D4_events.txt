@@ -1,0 +1,2 @@
+# test_repeat events 2026-11-28 03:40:06 Asia/Taipei mode=M1 reps=20000
+# total launches=40000 events=0

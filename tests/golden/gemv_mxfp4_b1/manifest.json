@@ -1,0 +1,24 @@
+{
+ "B": 1,
+ "K": 512,
+ "N": 16,
+ "case": "gemv_mxfp4_b1",
+ "files": {
+  "W_mma16.u8": "ad22eb02550a667ce071fb196bf1a8788a70d308f276f6e03f813e470608e32d",
+  "W_plain.u8": "91d4930b6bf572db5705dbe3fefd036a314c52c0c8205bb8976eca3c1a4c5969",
+  "W_repacked.u8": "382f6b22edac85312f5052dcb93866cdd731fc9ed6a8a63cd89d70a26e7890b1",
+  "Wdec.f64": "f781487cde8deec855253849f2d13606cd9d22d5ade5cfe8086dae97794ed9cd",
+  "Wf.f32": "245cb8e680e386ca52c65efac36ddfc38c1b4dbdf3ffc96b8ee0f7fbaa8e879d",
+  "scales.u8": "b54ab02b694f62438ce01b9aeee99306b7ba9f3f3e6dfd33b8b0340851c0aeb1",
+  "x.f16": "6a571b08c94ba7ae572741699b4fcd459a75e34072c0b3495b2d7dc668a627f7",
+  "y_ref.f16": "0b2e108993d27e46ab82e7295fd0b75737e1af4f1fb09c068d830f718be86667",
+  "y_ref.f64": "d1bddb05a68ee78b7db44c3897a7a4dad391228085a720f4a2261f4e00644645"
+ },
+ "format": "mxfp4",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 32,
+ "note": "random normal weights via packer; x sigma per row: [1.0]",
+ "packer_contract": true,
+ "seed": 20261127002
+}

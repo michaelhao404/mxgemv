@@ -1,0 +1,70 @@
+C 31 x 0.249U                                                  r_V4 15.439 (0.772 of c_blk)  r_V3emu 3.439
+C 31 x 0.749U                                                  r_V4 16.439 (0.822 of c_blk)  r_V3emu 3.561
+C mma0 15 x 0.499U; mma1 13 x 0.499U + 3 x 0.749U              r_V4 18.439 (0.922 of c_blk)  r_V3emu 6.439
+C mirror (all negative) of the previous                        r_V4 18.439 (0.922 of c_blk)  r_V3emu 6.439
+C mma0 15 x 0.2499U; mma1 16 x 0.2499U (fp16 rounds 0.2499U)   r_V4 15.492 (0.775 of c_blk)  r_V3emu 3.492
+G mxfp4    normal               V4 max 1.434 p999 0.587 mean 0.0048 | V3emu max 0.958 p999 0.479 mean 0.0041  (u32*S units)
+G mxfp4    heavy_tail           V4 max 4.517 p999 2.865 mean 0.3939 | V3emu max 5.871 p999 2.786 mean 0.3219  (u32*S units)
+G mxfp4    align_1big_2^k       V4 max 7.334 p999 4.314 mean 0.6156 | V3emu max 5.598 p999 3.561 mean 0.4917  (u32*S units)
+G mxfp4    align_adv_subulp     V4 max 15.895 p999 13.354 mean 3.9175 | V3emu max 7.965 p999 4.314 mean 0.8748  (u32*S units)
+G mxfp4    align_adv_quarter    V4 max 17.906 p999 17.017 mean 6.0907 | V3emu max 7.743 p999 5.010 mean 0.9546  (u32*S units)
+G mxfp4    cancel_pairs         V4 max 0.879 p999 0.480 mean 0.0076 | V3emu max 1.508 p999 0.585 mean 0.0151  (u32*S units)
+G mxfp4    cancel_big_2^k       V4 max 2.972 p999 1.729 mean 0.1846 | V3emu max 3.487 p999 2.151 mean 0.2607  (u32*S units)
+G mxfp4    ties_0.25..1.5ulp    V4 max 3.000 p999 3.000 mean 0.5869 | V3emu max 3.000 p999 2.500 mean 0.4986  (u32*S units)
+G mxint4   normal               V4 max 1.333 p999 0.552 mean 0.0050 | V3emu max 1.247 p999 0.418 mean 0.0043  (u32*S units)
+G mxint4   heavy_tail           V4 max 4.689 p999 2.929 mean 0.4340 | V3emu max 6.173 p999 2.920 mean 0.3604  (u32*S units)
+G mxint4   align_1big_2^k       V4 max 8.000 p999 4.427 mean 0.6364 | V3emu max 6.802 p999 3.684 mean 0.5135  (u32*S units)
+G mxint4   align_adv_subulp     V4 max 15.730 p999 13.202 mean 3.8323 | V3emu max 6.723 p999 4.315 mean 0.8750  (u32*S units)
+G mxint4   align_adv_quarter    V4 max 18.032 p999 17.012 mean 6.0903 | V3emu max 7.612 p999 4.998 mean 0.9575  (u32*S units)
+G mxint4   cancel_pairs         V4 max 0.847 p999 0.473 mean 0.0080 | V3emu max 1.491 p999 0.568 mean 0.0158  (u32*S units)
+G mxint4   cancel_big_2^k       V4 max 3.335 p999 1.764 mean 0.1923 | V3emu max 3.730 p999 2.237 mean 0.2748  (u32*S units)
+G mxint4   ties_0.25..1.5ulp    V4 max 3.000 p999 3.000 mean 0.5872 | V3emu max 3.000 p999 2.500 mean 0.4995  (u32*S units)
+G int4g32  normal               V4 max 1.290 p999 0.606 mean 0.0071 | V3emu max 1.184 p999 0.485 mean 0.0061  (u32*S units)
+G int4g32  heavy_tail           V4 max 4.915 p999 3.003 mean 0.4540 | V3emu max 5.823 p999 3.013 mean 0.3798  (u32*S units)
+G int4g32  align_1big_2^k       V4 max 6.905 p999 4.431 mean 0.6491 | V3emu max 6.233 p999 3.679 mean 0.5230  (u32*S units)
+G int4g32  align_adv_subulp     V4 max 15.680 p999 13.070 mean 3.8302 | V3emu max 6.413 p999 4.321 mean 0.8750  (u32*S units)
+G int4g32  align_adv_quarter    V4 max 18.104 p999 17.012 mean 6.0899 | V3emu max 7.081 p999 5.002 mean 0.9558  (u32*S units)
+G int4g32  cancel_pairs         V4 max 0.900 p999 0.504 mean 0.0106 | V3emu max 1.488 p999 0.626 mean 0.0212  (u32*S units)
+G int4g32  cancel_big_2^k       V4 max 2.959 p999 1.767 mean 0.1968 | V3emu max 3.769 p999 2.253 mean 0.2811  (u32*S units)
+G int4g32  ties_0.25..1.5ulp    V4 max 3.000 p999 3.000 mean 0.5867 | V3emu max 3.000 p999 2.500 mean 0.4986  (u32*S units)
+G int4g128 normal               V4 max 1.439 p999 0.616 mean 0.0070 | V3emu max 0.974 p999 0.485 mean 0.0061  (u32*S units)
+G int4g128 heavy_tail           V4 max 5.081 p999 2.993 mean 0.4540 | V3emu max 5.992 p999 2.983 mean 0.3792  (u32*S units)
+G int4g128 align_1big_2^k       V4 max 7.491 p999 4.435 mean 0.6499 | V3emu max 6.126 p999 3.670 mean 0.5243  (u32*S units)
+G int4g128 align_adv_subulp     V4 max 15.507 p999 13.106 mean 3.8309 | V3emu max 6.804 p999 4.320 mean 0.8744  (u32*S units)
+G int4g128 align_adv_quarter    V4 max 17.941 p999 17.014 mean 6.0888 | V3emu max 8.064 p999 4.991 mean 0.9564  (u32*S units)
+G int4g128 cancel_pairs         V4 max 0.983 p999 0.505 mean 0.0107 | V3emu max 1.566 p999 0.623 mean 0.0211  (u32*S units)
+G int4g128 cancel_big_2^k       V4 max 2.915 p999 1.770 mean 0.1962 | V3emu max 3.754 p999 2.238 mean 0.2809  (u32*S units)
+G int4g128 ties_0.25..1.5ulp    V4 max 3.000 p999 3.000 mean 0.5885 | V3emu max 3.000 p999 2.500 mean 0.5000  (u32*S units)
+R mxfp4    normal               unit V4 max 1.529 | row FP32 V4 max 2.304 p999 0.920 (e_acc 0.0140) V3emu max 2.304 (e_acc 0.0140) | fp16 bound ratio V4 0.455 V3 0.455 | emul!=V4 0
+R mxfp4    outlier_codes        unit V4 max 1.434 | row FP32 V4 max 5.426 p999 2.971 (e_acc 0.0331) V3emu max 5.426 (e_acc 0.0331) | fp16 bound ratio V4 0.468 V3 0.468 | emul!=V4 0
+R mxfp4    heavy_tail_x         unit V4 max 5.142 | row FP32 V4 max 9.395 p999 5.671 (e_acc 0.0573) V3emu max 8.593 (e_acc 0.0524) | fp16 bound ratio V4 0.361 V3 0.361 | emul!=V4 0
+R mxfp4    align_1big_per_unit  unit V4 max 7.365 | row FP32 V4 max 16.262 p999 7.555 (e_acc 0.0992) V3emu max 14.588 (e_acc 0.0890) | fp16 bound ratio V4 0.403 V3 0.403 | emul!=V4 0
+R mxfp4    adv_60000_samesign   unit V4 max 0.000 | row FP32 V4 max 10.134 p999 9.225 (e_acc 0.0618) V3emu max 10.134 (e_acc 0.0618) | fp16 bound ratio V4 0.000 V3 0.000 | emul!=V4 0
+R mxfp4    cancel_pairs         unit V4 max 0.164 | row FP32 V4 max 0.012 p999 0.009 (e_acc 0.0001) V3emu max 0.076 (e_acc 0.0005) | fp16 bound ratio V4 0.036 V3 0.036 | emul!=V4 0
+R mxfp4    quarter_adv_cross_cancel unit V4 max 15.766 | row FP32 V4 max 15.641 p999 14.611 (e_acc 0.3910) V3emu max 4.314 (e_acc 0.1078) | fp16 bound ratio V4 0.330 V3 0.079 | emul!=V4 0
+R mxfp4    quarter_adv_cross_cancel unit V4 max 17.164 | row FP32 V4 max 14.009 p999 12.634 (e_acc 0.0854) V3emu max 3.505 (e_acc 0.0214) | fp16 bound ratio V4 0.156 V3 0.156 | emul!=V4 0
+R mxint4   normal               unit V4 max 1.388 | row FP32 V4 max 1.331 p999 0.747 (e_acc 0.0081) V3emu max 1.331 (e_acc 0.0081) | fp16 bound ratio V4 0.443 V3 0.443 | emul!=V4 0
+R mxint4   outlier_codes        unit V4 max 1.589 | row FP32 V4 max 4.639 p999 2.922 (e_acc 0.0283) V3emu max 5.400 (e_acc 0.0329) | fp16 bound ratio V4 0.459 V3 0.459 | emul!=V4 0
+R mxint4   heavy_tail_x         unit V4 max 4.745 | row FP32 V4 max 6.331 p999 4.761 (e_acc 0.0386) V3emu max 6.331 (e_acc 0.0386) | fp16 bound ratio V4 0.337 V3 0.337 | emul!=V4 0
+R mxint4   align_1big_per_unit  unit V4 max 7.452 | row FP32 V4 max 10.026 p999 7.065 (e_acc 0.0611) V3emu max 11.482 (e_acc 0.0700) | fp16 bound ratio V4 0.351 V3 0.351 | emul!=V4 0
+R mxint4   adv_60000_samesign   unit V4 max 0.000 | row FP32 V4 max 9.322 p999 8.244 (e_acc 0.0568) V3emu max 9.322 (e_acc 0.0568) | fp16 bound ratio V4 0.000 V3 0.000 | emul!=V4 0
+R mxint4   cancel_pairs         unit V4 max 0.184 | row FP32 V4 max 0.018 p999 0.009 (e_acc 0.0001) V3emu max 0.048 (e_acc 0.0003) | fp16 bound ratio V4 0.028 V3 0.028 | emul!=V4 0
+R mxint4   quarter_adv_cross_cancel unit V4 max 15.561 | row FP32 V4 max 15.574 p999 14.668 (e_acc 0.3894) V3emu max 3.081 (e_acc 0.0770) | fp16 bound ratio V4 0.321 V3 0.081 | emul!=V4 0
+R mxint4   quarter_adv_cross_cancel unit V4 max 17.412 | row FP32 V4 max 14.537 p999 12.384 (e_acc 0.0886) V3emu max 3.938 (e_acc 0.0240) | fp16 bound ratio V4 0.154 V3 0.154 | emul!=V4 0
+R int4g32  normal               unit V4 max 1.367 | row FP32 V4 max 0.947 p999 0.590 (e_acc 0.0058) V3emu max 0.947 (e_acc 0.0058) | fp16 bound ratio V4 0.436 V3 0.436 | emul!=V4 0
+R int4g32  outlier_codes        unit V4 max 1.669 | row FP32 V4 max 7.613 p999 2.718 (e_acc 0.0464) V3emu max 7.613 (e_acc 0.0464) | fp16 bound ratio V4 0.465 V3 0.465 | emul!=V4 0
+R int4g32  heavy_tail_x         unit V4 max 5.308 | row FP32 V4 max 6.955 p999 3.829 (e_acc 0.0424) V3emu max 6.216 (e_acc 0.0379) | fp16 bound ratio V4 0.480 V3 0.480 | emul!=V4 0
+R int4g32  align_1big_per_unit  unit V4 max 7.882 | row FP32 V4 max 8.606 p999 6.452 (e_acc 0.0525) V3emu max 10.057 (e_acc 0.0613) | fp16 bound ratio V4 0.474 V3 0.474 | emul!=V4 0
+R int4g32  adv_60000_samesign   unit V4 max 0.000 | row FP32 V4 max 9.865 p999 8.878 (e_acc 0.0602) V3emu max 9.865 (e_acc 0.0602) | fp16 bound ratio V4 0.000 V3 0.000 | emul!=V4 0
+R int4g32  cancel_pairs         unit V4 max 0.150 | row FP32 V4 max 0.008 p999 0.006 (e_acc 0.0000) V3emu max 0.037 (e_acc 0.0002) | fp16 bound ratio V4 0.024 V3 0.024 | emul!=V4 0
+R int4g32  quarter_adv_cross_cancel unit V4 max 17.082 | row FP32 V4 max 15.144 p999 14.486 (e_acc 0.3786) V3emu max 4.501 (e_acc 0.1125) | fp16 bound ratio V4 0.312 V3 0.088 | emul!=V4 0
+R int4g32  quarter_adv_cross_cancel unit V4 max 17.465 | row FP32 V4 max 13.059 p999 11.968 (e_acc 0.0796) V3emu max 2.860 (e_acc 0.0174) | fp16 bound ratio V4 0.159 V3 0.156 | emul!=V4 0
+R int4g128 normal               unit V4 max 1.582 | row FP32 V4 max 0.970 p999 0.652 (e_acc 0.0059) V3emu max 0.970 (e_acc 0.0059) | fp16 bound ratio V4 0.444 V3 0.444 | emul!=V4 0
+R int4g128 outlier_codes        unit V4 max 1.377 | row FP32 V4 max 3.771 p999 1.975 (e_acc 0.0230) V3emu max 3.771 (e_acc 0.0230) | fp16 bound ratio V4 0.452 V3 0.452 | emul!=V4 0
+R int4g128 heavy_tail_x         unit V4 max 5.655 | row FP32 V4 max 6.432 p999 3.882 (e_acc 0.0392) V3emu max 6.900 (e_acc 0.0421) | fp16 bound ratio V4 0.469 V3 0.469 | emul!=V4 0
+R int4g128 align_1big_per_unit  unit V4 max 7.413 | row FP32 V4 max 11.432 p999 7.077 (e_acc 0.0697) V3emu max 11.432 (e_acc 0.0697) | fp16 bound ratio V4 0.475 V3 0.475 | emul!=V4 0
+R int4g128 adv_60000_samesign   unit V4 max 0.000 | row FP32 V4 max 10.356 p999 9.950 (e_acc 0.0631) V3emu max 10.356 (e_acc 0.0631) | fp16 bound ratio V4 0.000 V3 0.000 | emul!=V4 0
+R int4g128 cancel_pairs         unit V4 max 0.176 | row FP32 V4 max 0.014 p999 0.005 (e_acc 0.0001) V3emu max 0.031 (e_acc 0.0002) | fp16 bound ratio V4 0.020 V3 0.020 | emul!=V4 0
+R int4g128 quarter_adv_cross_cancel unit V4 max 16.148 | row FP32 V4 max 12.842 p999 12.842 (e_acc 0.3210) V3emu max 1.655 (e_acc 0.0414) | fp16 bound ratio V4 0.321 V3 0.036 | emul!=V4 0
+R int4g128 quarter_adv_cross_cancel unit V4 max 17.258 | row FP32 V4 max 10.553 p999 10.354 (e_acc 0.0643) V3emu max 1.397 (e_acc 0.0085) | fp16 bound ratio V4 0.064 V3 0.016 | emul!=V4 0
+emulation vs V4 kernel mismatches: 0 (0 = the isolated partial is the kernel's arithmetic)

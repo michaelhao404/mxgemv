@@ -1,0 +1,3 @@
+timestamp,commit,gpu_name,sm_count,bytes_per_buffer,gpu_idle_check,gbps_copy
+2026-12-01T19:35:44+08:00,8459a5b-dirty,"NVIDIA GeForce RTX 5070 Ti",70,536870912,pass,745.27
+2026-12-01T19:35:53+08:00,43f0cda,"NVIDIA GeForce RTX 5070 Ti",70,536870912,pass,745.27

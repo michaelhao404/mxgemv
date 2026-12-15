@@ -1,0 +1,25 @@
+{
+ "B": 2,
+ "K": 256,
+ "N": 8,
+ "case": "exact_int4g128",
+ "files": {
+  "W_mma16.u8": "77584e111598c4435ec48856a8e4b346c2dc3bd203f5cb06d833cd89306d122e",
+  "W_plain.u8": "f5af39c393b5e23a7eb4893b8530f7318246b6f48452ca2a4733ffe326821672",
+  "W_repacked.u8": "6cc6be030b42fe4e3e782ad748c9828d132de66aa1b63a27eb1370b4c90116e7",
+  "Wdec.f64": "b9a9bde43bd9d2601357c84a417629078729edb1fbdd7884dd535e4a21a2d5ff",
+  "Wf.f32": "76979eea4768da088e3e45263a83c59a038ce473a7fc72fc99b81b5b3ff4af55",
+  "scales.f16": "23f805ad3370001774bb46ea6b60fa67dc6573b788af2fb6a39d195429075044",
+  "x.f16": "ce2cf864df59cb5ab1ead38618ed59f69ddae3db33f38cd48d2e6c4f7e5d14c4",
+  "y_ref.f16": "859261c5e9c3fa5747868e1560383ffae39830bbd2511643734f2ff9db8e8bdb",
+  "y_ref.f64": "aab43a9eddba0a5e4a91dc91c66c2a9f13666ccbf0217d0a09e654e282990d16",
+  "zeros.u8": "f2ebd7f4b4974b49f3516069f4e332173ecb13da6f723913097d3d916b5ae511"
+ },
+ "format": "int4g128",
+ "gemv_api_version": 2,
+ "generator": "tests/golden/gen_golden.py",
+ "group": 128,
+ "note": "every |w*x| multiple of 2^-2 and sum_k |w x| <= 512 per output, so every partial sum in any order is exact in FP16 (and FP32); y is bit-exact for any correct kernel",
+ "packer_contract": true,
+ "seed": 20261127019
+}
